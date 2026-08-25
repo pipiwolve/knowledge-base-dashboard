@@ -1,0 +1,7288 @@
+{
+  "meta": {
+    "generatedAt": "2026-08-24T08:26:13.024138+00:00",
+    "vaultPath": "/Users/chenpengjian/Documents/百度项目管理/baidu",
+    "totalNotes": 283,
+    "totalImages": 0,
+    "totalTags": 362,
+    "totalLinks": 2379,
+    "totalBacklinks": 2024,
+    "totalEdges": 4403,
+    "orphanCount": 1,
+    "networkDensity": 0.0552,
+    "domainCount": 7,
+    "hubCount": 20
+  },
+  "overview": {
+    "stats": [
+      {
+        "label": "总笔记数",
+        "value": 283,
+        "trend": "up",
+        "icon": "📝"
+      },
+      {
+        "label": "知识域",
+        "value": 7,
+        "trend": "stable",
+        "icon": "🗂️"
+      },
+      {
+        "label": "双向链接",
+        "value": 4403,
+        "trend": "up",
+        "icon": "🔗"
+      },
+      {
+        "label": "标签种类",
+        "value": 362,
+        "trend": "up",
+        "icon": "🏷️"
+      },
+      {
+        "label": "孤儿笔记",
+        "value": 1,
+        "trend": "down",
+        "icon": "⚠️"
+      },
+      {
+        "label": "健康度",
+        "value": "100%",
+        "trend": "up",
+        "icon": "💚"
+      }
+    ],
+    "domains": [
+      {
+        "name": "客户项目",
+        "count": 123,
+        "color": "#D97757"
+      },
+      {
+        "name": "平台与方案",
+        "count": 76,
+        "color": "#8B9D77"
+      },
+      {
+        "name": "自我成长",
+        "count": 45,
+        "color": "#6B8E9F"
+      },
+      {
+        "name": "知识地图",
+        "count": 14,
+        "color": "#B5A284"
+      },
+      {
+        "name": "会议纪要",
+        "count": 13,
+        "color": "#C4956C"
+      },
+      {
+        "name": "归档",
+        "count": 11,
+        "color": "#9B8C7A"
+      },
+      {
+        "name": "其他",
+        "count": 1,
+        "color": "#9B8C7A"
+      }
+    ]
+  },
+  "domains": [
+    {
+      "name": "客户项目",
+      "count": 123,
+      "color": "#D97757",
+      "icon": "💼",
+      "notes": [
+        {
+          "title": "享道笔记-索引",
+          "date": "",
+          "status": "active",
+          "type": "索引"
+        },
+        {
+          "title": "启明 WebCoding · DuMate+FDE 接入 CAD 定制需求 POC 对话记录",
+          "date": "2026-08-04",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "Vibe Coding 小键盘产品市场调研报告",
+          "date": "2026-08-19",
+          "status": "active",
+          "type": "报告"
+        },
+        {
+          "title": "启明 WebCoding 项目索引",
+          "date": "2026-08-04",
+          "status": "active",
+          "type": "索引"
+        },
+        {
+          "title": "华润审图 索引",
+          "date": "",
+          "status": "active",
+          "type": "索引"
+        },
+        {
+          "title": "数据集说明",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "华润&百度AI图像检测分析报告_最终版",
+          "date": "2026-06-16",
+          "status": "active",
+          "type": "报告"
+        },
+        {
+          "title": "华润&百度AI图像检测分析报告_双阈值版",
+          "date": "2026-06-16",
+          "status": "archived",
+          "type": "报告"
+        },
+        {
+          "title": "华润&百度AI图像检测分析报告",
+          "date": "2026-06-16",
+          "status": "archived",
+          "type": "报告"
+        },
+        {
+          "title": "华润&百度AI图像检测分析报告_V1",
+          "date": "2026-06-16",
+          "status": "archived",
+          "type": "报告"
+        }
+      ]
+    },
+    {
+      "name": "平台与方案",
+      "count": 76,
+      "color": "#8B9D77",
+      "icon": "⚙️",
+      "notes": [
+        {
+          "title": "DuMate 接入 CRM MCP：完整案例",
+          "date": "2026-08-06",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "DuMate × 伐谋联合案例",
+          "date": "2026-08-10",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "DumateFDE · 索引",
+          "date": "2026-08-06",
+          "status": "active",
+          "type": "索引"
+        },
+        {
+          "title": "DuMate 接入 GitHub 研发交付：完整案例",
+          "date": "2026-08-06",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "DuMate × 百度网盘 联合案例 — 兴齐眼药新药研发",
+          "date": "2026-08-17",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "企业内SKILL管理平台架构",
+          "date": "2026-08-07",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "DuMate × 秒哒 联合案例（案例集）",
+          "date": "2026-08-06",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "DuMate × 伐谋联合案例",
+          "date": "2026-08-10",
+          "status": "active",
+          "type": "案例"
+        },
+        {
+          "title": "dumate x 灵医",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "星辰科技 · 拜访简报",
+          "date": "2026-08-06",
+          "status": "active",
+          "type": "笔记"
+        }
+      ]
+    },
+    {
+      "name": "自我成长",
+      "count": 45,
+      "color": "#6B8E9F",
+      "icon": "🌱",
+      "notes": [
+        {
+          "title": "项目经历可包装清单（基于知识库挖掘）",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "简历模块 · 索引",
+          "date": "2026-07-22",
+          "status": "active",
+          "type": "索引"
+        },
+        {
+          "title": "国内五大云厂商「售前解决方案」岗位 JD 梳理",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "简历（完整整合版 · 售前解决方案方向）",
+          "date": "2026-07-23",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "百度智能云项目面试 QA 知识库",
+          "date": "2026-08-06",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "简历「项目经历」模块（浓缩定稿 · 可直接写入）",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "简历_售前解决方案_可复制",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "AI技术学习",
+          "date": "2026-07-10",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "FDE轻量企业智能体构建思想（视频学习笔记）",
+          "date": "2026-08-03",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "PaddleOCR-VL-1.6 深度学习笔记",
+          "date": "2026-07-10",
+          "status": "active",
+          "type": "笔记"
+        }
+      ]
+    },
+    {
+      "name": "知识地图",
+      "count": 14,
+      "color": "#B5A284",
+      "icon": "🗺️",
+      "notes": [
+        {
+          "title": "知识库管理专家套件 · 原理与架构",
+          "date": "2026-08-22",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "📐 知识库规范（SCHEMA）",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "个人知识地图 · 总入口",
+          "date": "2026-07-22",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "2026-07-23",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "2026-07-28",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "2026-08-22",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "2026-08-06",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "2026-08-17",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "知识库夜间增量整理报告 2026-08-07",
+          "date": "2026-08-07",
+          "status": "active",
+          "type": "报告"
+        },
+        {
+          "title": "2026-08-13",
+          "date": "",
+          "status": "active",
+          "type": "笔记"
+        }
+      ]
+    },
+    {
+      "name": "会议纪要",
+      "count": 13,
+      "color": "#C4956C",
+      "icon": "📝",
+      "notes": [
+        {
+          "title": "会议纪要索引",
+          "date": "",
+          "status": "active",
+          "type": "索引"
+        },
+        {
+          "title": "6.4 会议纪要",
+          "date": "2026-06-04",
+          "status": "active",
+          "type": "会议"
+        },
+        {
+          "title": "8.18 兴齐眼药Dumate交流会议纪要",
+          "date": "2026-08-18",
+          "status": "active",
+          "type": "会议"
+        },
+        {
+          "title": "7.21 会议纪要",
+          "date": "2026-07-21",
+          "status": "active",
+          "type": "会议"
+        },
+        {
+          "title": "【20260715】屈臣氏伐谋平台使用问题沟通会议纪要",
+          "date": "2026-07-15",
+          "status": "active",
+          "type": "会议"
+        },
+        {
+          "title": "6.10 锂电池",
+          "date": "2026-06-10",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "6.9 拉普拉斯会议纪要",
+          "date": "2026-06-09",
+          "status": "active",
+          "type": "会议"
+        },
+        {
+          "title": "【20260817】中兴云电脑-百度Dumate合作交流会议纪要",
+          "date": "2026-08-17",
+          "status": "active",
+          "type": "会议"
+        },
+        {
+          "title": "6.9会议转录",
+          "date": "2026-06-09",
+          "status": "active",
+          "type": "笔记"
+        },
+        {
+          "title": "0716 dumate产品分享会议纪要",
+          "date": "2026-07-16",
+          "status": "active",
+          "type": "会议"
+        }
+      ]
+    },
+    {
+      "name": "归档",
+      "count": 11,
+      "color": "#9B8C7A",
+      "icon": "📦",
+      "notes": [
+        {
+          "title": "华润&百度AI图像检测分析报告_最终版 1",
+          "date": "",
+          "status": "归档",
+          "type": "报告"
+        },
+        {
+          "title": "World Cup Latest Results",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup Safe Prediction Context",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "百度云&佛山",
+          "date": "2026-06-16",
+          "status": "draft",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup Players",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup Live Snapshot",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup Teams",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup History",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup Prediction Context",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        },
+        {
+          "title": "World Cup Today Schedule",
+          "date": "",
+          "status": "archived",
+          "type": "笔记"
+        }
+      ]
+    },
+    {
+      "name": "其他",
+      "count": 1,
+      "color": "#9B8C7A",
+      "icon": "📄",
+      "notes": [
+        {
+          "title": "Agent 工具权限分级",
+          "date": "2026-07-30",
+          "status": "active",
+          "type": "笔记"
+        }
+      ]
+    }
+  ],
+  "growthTrend": [
+    {
+      "month": "2026-01",
+      "count": 10
+    },
+    {
+      "month": "2026-02",
+      "count": 3
+    },
+    {
+      "month": "2026-05",
+      "count": 1
+    },
+    {
+      "month": "2026-06",
+      "count": 40
+    },
+    {
+      "month": "2026-07",
+      "count": 94
+    },
+    {
+      "month": "2026-08",
+      "count": 34
+    }
+  ],
+  "noteTypes": [
+    {
+      "name": "笔记",
+      "count": 198
+    },
+    {
+      "name": "索引",
+      "count": 32
+    },
+    {
+      "name": "报告",
+      "count": 28
+    },
+    {
+      "name": "会议",
+      "count": 10
+    },
+    {
+      "name": "案例",
+      "count": 9
+    },
+    {
+      "name": "手册",
+      "count": 4
+    },
+    {
+      "name": "文档",
+      "count": 1
+    },
+    {
+      "name": "技术",
+      "count": 1
+    }
+  ],
+  "healthMetrics": {
+    "orphanRate": 0.4,
+    "linkDensity": 15.56,
+    "tagCoverage": 127.9,
+    "activeRate": 88.0
+  },
+  "topTags": [
+    {
+      "name": "项目/西城微科",
+      "count": 44
+    },
+    {
+      "name": "类型/项目文档",
+      "count": 25
+    },
+    {
+      "name": "伐谋",
+      "count": 23
+    },
+    {
+      "name": "世界杯",
+      "count": 22
+    },
+    {
+      "name": "索引",
+      "count": 20
+    },
+    {
+      "name": "类型/迭代记录",
+      "count": 19
+    },
+    {
+      "name": "DuMate",
+      "count": 14
+    },
+    {
+      "name": "cloud-architect-roadmap",
+      "count": 14
+    },
+    {
+      "name": "市场调研",
+      "count": 12
+    },
+    {
+      "name": "类型/会议纪要",
+      "count": 11
+    },
+    {
+      "name": "西城微科小程序",
+      "count": 11
+    },
+    {
+      "name": "代码仓库学习",
+      "count": 11
+    },
+    {
+      "name": "类型/技术方案",
+      "count": 10
+    },
+    {
+      "name": "知识库",
+      "count": 10
+    },
+    {
+      "name": "小贝Ball世界杯",
+      "count": 9
+    },
+    {
+      "name": "类型/索引",
+      "count": 9
+    },
+    {
+      "name": "百度智能云",
+      "count": 8
+    },
+    {
+      "name": "华润",
+      "count": 8
+    },
+    {
+      "name": "百度云",
+      "count": 8
+    },
+    {
+      "name": "MOC",
+      "count": 7
+    }
+  ],
+  "topLinked": [
+    {
+      "name": "西城微科小程序-索引",
+      "count": 89
+    },
+    {
+      "name": "百度云产品技术文档-索引",
+      "count": 73
+    },
+    {
+      "name": "启明云端小程序-索引",
+      "count": 68
+    },
+    {
+      "name": "伐谋Skills-索引",
+      "count": 65
+    },
+    {
+      "name": "技术方案-索引",
+      "count": 60
+    },
+    {
+      "name": "市场调研-索引",
+      "count": 46
+    },
+    {
+      "name": "小贝Ball世界杯-索引",
+      "count": 45
+    },
+    {
+      "name": "代码仓库学习-索引",
+      "count": 45
+    },
+    {
+      "name": "AI技术学习",
+      "count": 39
+    },
+    {
+      "name": "云计算架构师路线图-索引",
+      "count": 35
+    },
+    {
+      "name": "PRD_西城微科小程序_V1.0",
+      "count": 34
+    },
+    {
+      "name": "会议纪要-索引",
+      "count": 30
+    },
+    {
+      "name": "迭代时间线",
+      "count": 28
+    },
+    {
+      "name": "图生图解决方案-索引",
+      "count": 27
+    },
+    {
+      "name": "蓝牙协议",
+      "count": 26
+    },
+    {
+      "name": "任务完成度与卡点-BRTC接入微信小程序需要专业认证",
+      "count": 22
+    },
+    {
+      "name": "华润审图-索引",
+      "count": 21
+    },
+    {
+      "name": "小度iot-索引",
+      "count": 21
+    },
+    {
+      "name": "宝洁搜索验证-索引",
+      "count": 20
+    },
+    {
+      "name": "世界杯静态知识库_20260706-索引",
+      "count": 20
+    }
+  ],
+  "hubPages": [
+    {
+      "title": "西城微科小程序索引",
+      "domain": "客户项目",
+      "degree": 159
+    },
+    {
+      "title": "百度云产品技术文档索引",
+      "domain": "平台与方案",
+      "degree": 101
+    },
+    {
+      "title": "伐谋Skills-索引",
+      "domain": "平台与方案",
+      "degree": 91
+    },
+    {
+      "title": "启明云端小程序记录索引",
+      "domain": "客户项目",
+      "degree": 74
+    },
+    {
+      "title": "技术方案索引",
+      "domain": "平台与方案",
+      "degree": 70
+    },
+    {
+      "title": "市场调研-索引",
+      "domain": "客户项目",
+      "degree": 65
+    },
+    {
+      "title": "小贝Ball世界杯-索引",
+      "domain": "客户项目",
+      "degree": 64
+    },
+    {
+      "title": "代码仓库学习 索引",
+      "domain": "自我成长",
+      "degree": 52
+    },
+    {
+      "title": "云计算架构师路线图-索引",
+      "domain": "自我成长",
+      "degree": 49
+    },
+    {
+      "title": "会议纪要索引",
+      "domain": "会议纪要",
+      "degree": 48
+    },
+    {
+      "title": "世界杯静态知识库_20260706-索引",
+      "domain": "客户项目",
+      "degree": 35
+    },
+    {
+      "title": "图生图解决方案索引",
+      "domain": "平台与方案",
+      "degree": 33
+    },
+    {
+      "title": "DumateFDE · 索引",
+      "domain": "平台与方案",
+      "degree": 27
+    },
+    {
+      "title": "标准文档索引",
+      "domain": "平台与方案",
+      "degree": 27
+    },
+    {
+      "title": "华润审图 索引",
+      "domain": "客户项目",
+      "degree": 26
+    }
+  ],
+  "recentUpdates": [
+    {
+      "title": "知识库管理专家套件 · 原理与架构",
+      "date": "2026-08-22",
+      "domain": "知识地图",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/00_知识地图/知识库管理专家套件-原理与架构.md"
+    },
+    {
+      "title": "Vibe Coding 小键盘产品市场调研报告",
+      "date": "2026-08-19",
+      "domain": "客户项目",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/20_客户项目/启明webcoding/vibe-coding-keypad-market-report.md"
+    },
+    {
+      "title": "8.18 兴齐眼药Dumate交流会议纪要",
+      "date": "2026-08-18",
+      "domain": "会议纪要",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/40_会议纪要/会议纪要/8.18 兴齐眼药Dumate交流会议纪要.md"
+    },
+    {
+      "title": "DuMate vs 库库AI：竞品精简对照",
+      "date": "2026-08-17",
+      "domain": "客户项目",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/20_客户项目/市场调研/DuMate_vs_库库AI_竞品精简版 .md"
+    },
+    {
+      "title": "DuMate × 百度网盘 联合案例 — 兴齐眼药新药研发",
+      "date": "2026-08-17",
+      "domain": "平台与方案",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/30_平台与方案/DumateFDE/DuMate×百度网盘联合案例-兴齐眼药新药研发.md"
+    },
+    {
+      "title": "【20260817】中兴云电脑-百度Dumate合作交流会议纪要",
+      "date": "2026-08-17",
+      "domain": "会议纪要",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/40_会议纪要/会议纪要/20260817中兴云电脑-百度Dumate合作交流会议纪要.md"
+    },
+    {
+      "title": "DeepSeek Harness · Seedance 六镜头提示词（90 秒）",
+      "date": "2026-08-14",
+      "domain": "自我成长",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/10_自我成长/DeepseekHarness/DeepSeek-Harness-Seedance六镜头提示词-90秒.md"
+    },
+    {
+      "title": "DeepSeek Harness 视频分镜脚本（90 秒）",
+      "date": "2026-08-14",
+      "domain": "自我成长",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/10_自我成长/DeepseekHarness/DeepSeek-Harness视频分镜脚本-90秒.md"
+    },
+    {
+      "title": "DeepSeek Harness 研究报告（初稿）",
+      "date": "2026-08-14",
+      "domain": "自我成长",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/10_自我成长/DeepseekHarness/DeepSeek-Harness研究报告-初稿.md"
+    },
+    {
+      "title": "DeepSeek Harness 竞品分享会",
+      "date": "2026-08-14",
+      "domain": "自我成长",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/10_自我成长/DeepseekHarness/竞品分享会-dpharness.md"
+    },
+    {
+      "title": "DeepSeek Harness 研究索引",
+      "date": "2026-08-14",
+      "domain": "自我成长",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/10_自我成长/DeepseekHarness/DeepseekHarness-索引.md"
+    },
+    {
+      "title": "酷得机芯 · 索引",
+      "date": "2026-08-13",
+      "domain": "客户项目",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/20_客户项目/酷得机芯/酷得机芯-索引.md"
+    },
+    {
+      "title": "酷得机芯 RTOS(Altos) SDK 修复说明",
+      "date": "2026-08-13",
+      "domain": "客户项目",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/20_客户项目/酷得机芯/修改方案说明.md"
+    },
+    {
+      "title": "DuMate × 伐谋联合案例",
+      "date": "2026-08-10",
+      "domain": "平台与方案",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/30_平台与方案/DumateFDE/DuMate×伐谋联合案例.md"
+    },
+    {
+      "title": "DuMate × 伐谋联合案例",
+      "date": "2026-08-10",
+      "domain": "平台与方案",
+      "path": "/Users/chenpengjian/Documents/百度项目管理/baidu/30_平台与方案/DumateFDE/DuMate × 伐谋 联合案例.md"
+    }
+  ],
+  "orphans": {
+    "count": 1,
+    "list": [
+      {
+        "title": "dumate x 灵医",
+        "domain": "平台与方案",
+        "date": ""
+      }
+    ]
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "西城微科小程序-索引",
+        "name": "西城微科小程序索引",
+        "category": "客户项目",
+        "value": 159,
+        "symbolSize": 35.849999999999994,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "百度云产品技术文档-索引",
+        "name": "百度云产品技术文档索引",
+        "category": "平台与方案",
+        "value": 101,
+        "symbolSize": 27.15,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "伐谋Skills-索引",
+        "name": "伐谋Skills-索引",
+        "category": "平台与方案",
+        "value": 91,
+        "symbolSize": 25.65,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "启明云端小程序-索引",
+        "name": "启明云端小程序记录索引",
+        "category": "客户项目",
+        "value": 74,
+        "symbolSize": 23.1,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "技术方案-索引",
+        "name": "技术方案索引",
+        "category": "平台与方案",
+        "value": 70,
+        "symbolSize": 22.5,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "市场调研-索引",
+        "name": "市场调研-索引",
+        "category": "客户项目",
+        "value": 65,
+        "symbolSize": 21.75,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代时间线",
+        "name": "西城微科小程序迭代时间线",
+        "category": "客户项目",
+        "value": 64,
+        "symbolSize": 21.6,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "小贝Ball世界杯-索引",
+        "name": "小贝Ball世界杯-索引",
+        "category": "客户项目",
+        "value": 64,
+        "symbolSize": 21.6,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "代码仓库学习-索引",
+        "name": "代码仓库学习 索引",
+        "category": "自我成长",
+        "value": 52,
+        "symbolSize": 19.8,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "知识地图",
+        "name": "个人知识地图 · 总入口",
+        "category": "知识地图",
+        "value": 51,
+        "symbolSize": 19.65,
+        "domainColor": "#B5A284"
+      },
+      {
+        "id": "云计算架构师路线图-索引",
+        "name": "云计算架构师路线图-索引",
+        "category": "自我成长",
+        "value": 49,
+        "symbolSize": 19.35,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "会议纪要-索引",
+        "name": "会议纪要索引",
+        "category": "会议纪要",
+        "value": 48,
+        "symbolSize": 19.2,
+        "domainColor": "#C4956C"
+      },
+      {
+        "id": "AI技术学习",
+        "name": "AI技术学习",
+        "category": "自我成长",
+        "value": 40,
+        "symbolSize": 18.0,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "PRD_西城微科小程序_V1.0",
+        "name": "PRD_西城微科小程序_V1.0",
+        "category": "客户项目",
+        "value": 37,
+        "symbolSize": 17.55,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "屈臣氏伐谋问题集_整理版",
+        "name": "屈臣氏伐谋问题集（整理版）",
+        "category": "平台与方案",
+        "value": 36,
+        "symbolSize": 17.4,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "世界杯静态知识库_20260706-索引",
+        "name": "世界杯静态知识库_20260706-索引",
+        "category": "客户项目",
+        "value": 35,
+        "symbolSize": 17.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "蓝牙协议",
+        "name": "蓝牙协议",
+        "category": "客户项目",
+        "value": 33,
+        "symbolSize": 16.95,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "图生图解决方案-索引",
+        "name": "图生图解决方案索引",
+        "category": "平台与方案",
+        "value": 33,
+        "symbolSize": 16.95,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "任务完成度与卡点-BRTC接入微信小程序需要专业认证",
+        "name": "任务完成度与卡点-BRTC接入微信小程序需要专业认证",
+        "category": "客户项目",
+        "value": 29,
+        "symbolSize": 16.35,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "DumateFDE-索引",
+        "name": "DumateFDE · 索引",
+        "category": "平台与方案",
+        "value": 27,
+        "symbolSize": 16.05,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "标准文档-索引",
+        "name": "标准文档索引",
+        "category": "平台与方案",
+        "value": 27,
+        "symbolSize": 16.05,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "华润审图-索引",
+        "name": "华润审图 索引",
+        "category": "客户项目",
+        "value": 26,
+        "symbolSize": 15.9,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "WebSocket API 迁移报告",
+        "name": "WebSocket API 迁移报告",
+        "category": "客户项目",
+        "value": 25,
+        "symbolSize": 15.75,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "sdk-语音识别失败",
+        "name": "sdk-语音识别失败",
+        "category": "客户项目",
+        "value": 24,
+        "symbolSize": 15.6,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "RTC 知识库使用配置文档",
+        "name": "RTC 知识库使用配置文档",
+        "category": "客户项目",
+        "value": 24,
+        "symbolSize": 15.6,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "享道笔记-索引",
+        "name": "享道笔记-索引",
+        "category": "客户项目",
+        "value": 23,
+        "symbolSize": 15.45,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_players",
+        "name": "World Cup Players",
+        "category": "客户项目",
+        "value": 22,
+        "symbolSize": 15.3,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_live_snapshot",
+        "name": "World Cup Live Snapshot",
+        "category": "客户项目",
+        "value": 22,
+        "symbolSize": 15.3,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "README",
+        "name": "模块化系统说明书目录",
+        "category": "平台与方案",
+        "value": 22,
+        "symbolSize": 15.3,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "小度iot-索引",
+        "name": "小度iot索引",
+        "category": "平台与方案",
+        "value": 22,
+        "symbolSize": 15.3,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "worldcup_latest_results",
+        "name": "World Cup Latest Results",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_safe_prediction_context",
+        "name": "World Cup Safe Prediction Context",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_teams",
+        "name": "World Cup Teams",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_history",
+        "name": "World Cup History",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_prediction_context",
+        "name": "World Cup Prediction Context",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_today_schedule",
+        "name": "World Cup Today Schedule",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "worldcup_rules",
+        "name": "World Cup Rules",
+        "category": "客户项目",
+        "value": 21,
+        "symbolSize": 15.15,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "宝洁搜索验证-索引",
+        "name": "宝洁搜索验证 索引",
+        "category": "客户项目",
+        "value": 20,
+        "symbolSize": 15.0,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "产品文档总览",
+        "name": "百度智能云产品技术文档总览",
+        "category": "平台与方案",
+        "value": 20,
+        "symbolSize": 15.0,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "AI服务-千帆与文心大模型",
+        "name": "AI服务 — 千帆与文心大模型",
+        "category": "平台与方案",
+        "value": 20,
+        "symbolSize": 15.0,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "迭代_v2.2",
+        "name": "迭代_v2.2",
+        "category": "客户项目",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "计算服务-BCC云服务器",
+        "name": "计算服务 — BCC云服务器",
+        "category": "平台与方案",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "数据库服务-RDS与GaiaDB",
+        "name": "数据库服务 — RDS与GaiaDB",
+        "category": "平台与方案",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "存储服务-BOS对象存储",
+        "name": "存储服务 — BOS对象存储",
+        "category": "平台与方案",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "安全服务-WAF与DDoS防护",
+        "name": "安全服务 — WAF与DDoS防护",
+        "category": "平台与方案",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "网络服务-VPC与CDN",
+        "name": "网络服务 — VPC与CDN",
+        "category": "平台与方案",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "容器服务-CCE",
+        "name": "容器服务 — CCE",
+        "category": "平台与方案",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "system-architecture",
+        "name": "系统架构基础与方案设计（系统设计）",
+        "category": "自我成长",
+        "value": 19,
+        "symbolSize": 14.85,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考",
+        "name": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考",
+        "category": "平台与方案",
+        "value": 18,
+        "symbolSize": 14.7,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "2026-07-28",
+        "name": "2026-07-28",
+        "category": "知识地图",
+        "value": 18,
+        "symbolSize": 14.7,
+        "domainColor": "#B5A284"
+      },
+      {
+        "id": "P800 混合云模型能力与适配文档",
+        "name": "P800 混合云模型能力与适配文档",
+        "category": "客户项目",
+        "value": 17,
+        "symbolSize": 14.55,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "蓝牙协议迭代_sdk替换",
+        "name": "蓝牙协议迭代_sdk替换",
+        "category": "客户项目",
+        "value": 17,
+        "symbolSize": 14.55,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v2.5",
+        "name": "迭代_v2.5",
+        "category": "客户项目",
+        "value": 17,
+        "symbolSize": 14.55,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v2.0",
+        "name": "迭代_v2.0",
+        "category": "客户项目",
+        "value": 17,
+        "symbolSize": 14.55,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "图生图验证_带成本对比",
+        "name": "图生图验证_带成本对比",
+        "category": "平台与方案",
+        "value": 17,
+        "symbolSize": 14.55,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "gpu-story",
+        "name": "GPU 云服务器选型（AI 与大模型）",
+        "category": "自我成长",
+        "value": 17,
+        "symbolSize": 14.55,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "迭代_v1.8",
+        "name": "迭代_v1.8",
+        "category": "客户项目",
+        "value": 16,
+        "symbolSize": 14.4,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "西城微科资源消耗预估",
+        "name": "西城微科资源消耗预估",
+        "category": "客户项目",
+        "value": 16,
+        "symbolSize": 14.4,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "蓝牙模块确认代码",
+        "name": "蓝牙模块确认代码",
+        "category": "客户项目",
+        "value": 16,
+        "symbolSize": 14.4,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "DuMate-GitHub研发交付-完整案例",
+        "name": "DuMate 接入 GitHub 研发交付：完整案例",
+        "category": "平台与方案",
+        "value": 16,
+        "symbolSize": 14.4,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "简历-索引",
+        "name": "简历模块 · 索引",
+        "category": "自我成长",
+        "value": 16,
+        "symbolSize": 14.4,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "domain-5znhll-story",
+        "name": "深度学习完整技术蓝图（AI 与大模型）",
+        "category": "自我成长",
+        "value": 16,
+        "symbolSize": 14.4,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "华润&百度AI图像检测分析报告_双阈值版",
+        "name": "华润&百度AI图像检测分析报告_双阈值版",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v2.3",
+        "name": "迭代_v2.3",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v1.1_1",
+        "name": "迭代_v1.1_1",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v1.5",
+        "name": "迭代_v1.5",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v1.2",
+        "name": "迭代_v1.2",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v3.0",
+        "name": "迭代_v3.0",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "迭代_v2.1",
+        "name": "迭代_v2.1",
+        "category": "客户项目",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#D97757"
+      },
+      {
+        "id": "BRTC-索引",
+        "name": "BRTC索引",
+        "category": "平台与方案",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "伐谋Skills问题排查",
+        "name": "伐谋Skills问题排查",
+        "category": "平台与方案",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "伐谋Skills完整指南",
+        "name": "伐谋Skills完整指南",
+        "category": "平台与方案",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "伐谋操作手册",
+        "name": "伐谋操作手册",
+        "category": "平台与方案",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "零售预测公有云案例分析",
+        "name": "零售预测公有云案例分析",
+        "category": "平台与方案",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#8B9D77"
+      },
+      {
+        "id": "palantir-story",
+        "name": "百度胜算与 Palantir 调研（云基础设施）",
+        "category": "自我成长",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "ontology-story",
+        "name": "Ontology（云基础设施）",
+        "category": "自我成长",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "domain-69xo4x-story",
+        "name": "计算机网络（云基础设施）",
+        "category": "自我成长",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "name": "EP31-AI产业链跟踪5月刊-从LTA长协到800VDC电力链，寻找AI 硬件的新机会",
+        "category": "自我成长",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "name": "EP37-AI产业链6月刊-META鬼故事 PK 存储爆裂财报-硬件的下半场",
+        "category": "自我成长",
+        "value": 15,
+        "symbolSize": 14.25,
+        "domainColor": "#6B8E9F"
+      },
+      {
+        "id": "华润&百度AI图像检测分析报告",
+        "name": "华润&百度AI图像检测分析报告",
+        "category": "客户项目",
+        "value": 14,
+        "symbolSize": 14.1,
+        "domainColor": "#D97757"
+      }
+    ],
+    "edges": [
+      {
+        "source": "worldcup_latest_results",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_teams",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_history",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_prediction_context",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_today_schedule",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "worldcup_rules",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "西城微科小程序-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "标准文档-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "BRTC-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "享道笔记-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "华润审图-索引",
+        "target": "华润&百度AI图像检测分析报告"
+      },
+      {
+        "source": "华润审图-索引",
+        "target": "华润&百度AI图像检测分析报告_双阈值版"
+      },
+      {
+        "source": "华润审图-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "华润审图-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "华润&百度AI图像检测分析报告_双阈值版",
+        "target": "华润&百度AI图像检测分析报告"
+      },
+      {
+        "source": "华润&百度AI图像检测分析报告_双阈值版",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "华润&百度AI图像检测分析报告",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "启明云端小程序-索引",
+        "target": "西城微科小程序-索引"
+      },
+      {
+        "source": "启明云端小程序-索引",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "启明云端小程序-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "启明云端小程序-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "市场调研-索引",
+        "target": "P800 混合云模型能力与适配文档"
+      },
+      {
+        "source": "P800 混合云模型能力与适配文档",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "WebSocket API 迁移报告",
+        "target": "蓝牙协议迭代_sdk替换"
+      },
+      {
+        "source": "WebSocket API 迁移报告",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "WebSocket API 迁移报告",
+        "target": "迭代_v2.5"
+      },
+      {
+        "source": "WebSocket API 迁移报告",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "WebSocket API 迁移报告",
+        "target": "西城微科小程序-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v1.1_1"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v1.2"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v1.5"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v1.8"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v2.0"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v2.1"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v2.2"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v2.3"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v2.5"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代_v3.0"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "蓝牙协议迭代_sdk替换"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "sdk-语音识别失败"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "西城微科资源消耗预估"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "README"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "标准文档-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "BRTC-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "西城微科小程序-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "迭代_v2.3",
+        "target": "迭代_v2.2"
+      },
+      {
+        "source": "迭代_v2.3",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v2.3",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "迭代_v2.3",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v2.3",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "迭代_v2.3",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "sdk-语音识别失败",
+        "target": "蓝牙协议迭代_sdk替换"
+      },
+      {
+        "source": "sdk-语音识别失败",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "sdk-语音识别失败",
+        "target": "WebSocket API 迁移报告"
+      },
+      {
+        "source": "sdk-语音识别失败",
+        "target": "迭代_v2.5"
+      },
+      {
+        "source": "sdk-语音识别失败",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v1.1_1",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v1.1_1",
+        "target": "迭代_v1.2"
+      },
+      {
+        "source": "迭代_v1.1_1",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "迭代_v1.1_1",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v1.1_1",
+        "target": "sdk-语音识别失败"
+      },
+      {
+        "source": "迭代_v1.1_1",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v1.5",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v1.5",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "迭代_v1.5",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v1.5",
+        "target": "sdk-语音识别失败"
+      },
+      {
+        "source": "迭代_v1.5",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "迭代_v1.5",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v2.2",
+        "target": "迭代_v2.1"
+      },
+      {
+        "source": "迭代_v2.2",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v2.2",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "迭代_v2.2",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v2.2",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "迭代_v2.2",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v1.8",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v1.8",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "迭代_v1.8",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v1.8",
+        "target": "sdk-语音识别失败"
+      },
+      {
+        "source": "迭代_v1.8",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "PRD_西城微科小程序_V1.0",
+        "target": "迭代_v2.0"
+      },
+      {
+        "source": "PRD_西城微科小程序_V1.0",
+        "target": "迭代时间线"
+      },
+      {
+        "source": "PRD_西城微科小程序_V1.0",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "PRD_西城微科小程序_V1.0",
+        "target": "WebSocket API 迁移报告"
+      },
+      {
+        "source": "PRD_西城微科小程序_V1.0",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代时间线",
+        "target": "迭代_v1.2"
+      },
+      {
+        "source": "迭代时间线",
+        "target": "迭代_v2.0"
+      },
+      {
+        "source": "迭代时间线",
+        "target": "迭代_v2.1"
+      },
+      {
+        "source": "迭代时间线",
+        "target": "迭代_v2.5"
+      },
+      {
+        "source": "迭代时间线",
+        "target": "迭代_v3.0"
+      },
+      {
+        "source": "迭代时间线",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "蓝牙协议迭代_sdk替换",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "蓝牙协议迭代_sdk替换",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "蓝牙协议迭代_sdk替换",
+        "target": "迭代_v2.5"
+      },
+      {
+        "source": "蓝牙协议迭代_sdk替换",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "蓝牙协议迭代_sdk替换",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v2.5",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v2.5",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "迭代_v2.5",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v1.2",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v1.2",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v1.2",
+        "target": "sdk-语音识别失败"
+      },
+      {
+        "source": "迭代_v1.2",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "西城微科资源消耗预估",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "西城微科资源消耗预估",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v3.0",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v3.0",
+        "target": "WebSocket API 迁移报告"
+      },
+      {
+        "source": "迭代_v3.0",
+        "target": "sdk-语音识别失败"
+      },
+      {
+        "source": "迭代_v3.0",
+        "target": "任务完成度与卡点-BRTC接入微信小程序需要专业认证"
+      },
+      {
+        "source": "迭代_v3.0",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "任务完成度与卡点-BRTC接入微信小程序需要专业认证",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v2.1",
+        "target": "迭代_v2.0"
+      },
+      {
+        "source": "迭代_v2.1",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "迭代_v2.1",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v2.1",
+        "target": "蓝牙协议迭代_sdk替换"
+      },
+      {
+        "source": "迭代_v2.1",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "迭代_v2.1",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "迭代_v2.0",
+        "target": "蓝牙协议"
+      },
+      {
+        "source": "迭代_v2.0",
+        "target": "蓝牙协议迭代_sdk替换"
+      },
+      {
+        "source": "迭代_v2.0",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "迭代_v2.0",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "蓝牙协议",
+        "target": "蓝牙模块确认代码"
+      },
+      {
+        "source": "蓝牙协议",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "蓝牙模块确认代码",
+        "target": "PRD_西城微科小程序_V1.0"
+      },
+      {
+        "source": "蓝牙模块确认代码",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "西城微科小程序-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "标准文档-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "BRTC-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "世界杯静态知识库_20260706-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "宝洁搜索验证-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "宝洁搜索验证-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_live_snapshot"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_latest_results"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_history"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_teams"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_players"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "worldcup_safe_prediction_context"
+      },
+      {
+        "source": "RTC 知识库使用配置文档",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "标准文档-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "BRTC-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "小贝Ball世界杯-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_history"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_live_snapshot"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_teams"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_players"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_safe_prediction_context"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_latest_results",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_history"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_live_snapshot"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_teams"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_players"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_safe_prediction_context",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "worldcup_history"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "worldcup_live_snapshot"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "worldcup_teams"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_players",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "worldcup_history"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "worldcup_teams"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_live_snapshot",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_teams",
+        "target": "worldcup_history"
+      },
+      {
+        "source": "worldcup_teams",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_teams",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "worldcup_teams",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_teams",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_history",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_history",
+        "target": "worldcup_prediction_context"
+      },
+      {
+        "source": "worldcup_history",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_history",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_prediction_context",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_prediction_context",
+        "target": "worldcup_today_schedule"
+      },
+      {
+        "source": "worldcup_prediction_context",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_today_schedule",
+        "target": "worldcup_rules"
+      },
+      {
+        "source": "worldcup_today_schedule",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "worldcup_rules",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "DumateFDE-索引",
+        "target": "DuMate-GitHub研发交付-完整案例"
+      },
+      {
+        "source": "DumateFDE-索引",
+        "target": "知识地图"
+      },
+      {
+        "source": "DuMate-GitHub研发交付-完整案例",
+        "target": "知识地图"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "BRTC-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "标准文档-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "BRTC-索引",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "BRTC-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "BRTC-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "计算服务-BCC云服务器"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "存储服务-BOS对象存储"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "网络服务-VPC与CDN"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "数据库服务-RDS与GaiaDB"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "安全服务-WAF与DDoS防护"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "产品文档总览",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "存储服务-BOS对象存储"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "数据库服务-RDS与GaiaDB"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "网络服务-VPC与CDN"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "安全服务-WAF与DDoS防护"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "计算服务-BCC云服务器",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "存储服务-BOS对象存储"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "网络服务-VPC与CDN"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "安全服务-WAF与DDoS防护"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "数据库服务-RDS与GaiaDB",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "网络服务-VPC与CDN"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "安全服务-WAF与DDoS防护"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "存储服务-BOS对象存储",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "网络服务-VPC与CDN"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "安全服务-WAF与DDoS防护",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "网络服务-VPC与CDN",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "网络服务-VPC与CDN",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "网络服务-VPC与CDN",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "网络服务-VPC与CDN",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "网络服务-VPC与CDN",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "网络服务-VPC与CDN",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "容器服务-CCE"
+      },
+      {
+        "source": "百度云产品技术文档-索引",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "容器服务-CCE",
+        "target": "AI服务-千帆与文心大模型"
+      },
+      {
+        "source": "容器服务-CCE",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "容器服务-CCE",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "容器服务-CCE",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "AI服务-千帆与文心大模型",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "AI服务-千帆与文心大模型",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "AI服务-千帆与文心大模型",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "图生图解决方案-索引",
+        "target": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考"
+      },
+      {
+        "source": "图生图解决方案-索引",
+        "target": "图生图验证_带成本对比"
+      },
+      {
+        "source": "图生图验证_带成本对比",
+        "target": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考"
+      },
+      {
+        "source": "图生图验证_带成本对比",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "小度iot-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "伐谋Skills问题排查",
+        "target": "伐谋Skills完整指南"
+      },
+      {
+        "source": "伐谋Skills问题排查",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "伐谋Skills问题排查",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "伐谋Skills完整指南",
+        "target": "伐谋操作手册"
+      },
+      {
+        "source": "伐谋Skills完整指南",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "伐谋Skills完整指南",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "伐谋操作手册"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "零售预测公有云案例分析"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "屈臣氏伐谋问题集_整理版"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "会议纪要-索引"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "伐谋Skills-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "屈臣氏伐谋问题集_整理版",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "伐谋操作手册",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "零售预测公有云案例分析",
+        "target": "伐谋操作手册"
+      },
+      {
+        "source": "零售预测公有云案例分析",
+        "target": "伐谋Skills完整指南"
+      },
+      {
+        "source": "技术方案-索引",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "简历-索引",
+        "target": "西城微科小程序-索引"
+      },
+      {
+        "source": "简历-索引",
+        "target": "知识地图"
+      },
+      {
+        "source": "AI技术学习",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "AI技术学习",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "代码仓库学习-索引",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "system-architecture"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "domain-69xo4x-story"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "ontology-story"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "palantir-story"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "gpu-story"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "2026-07-09-ep37-ai-6-meta-pk-btbsji"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz"
+      },
+      {
+        "source": "云计算架构师路线图-索引",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "system-architecture",
+        "target": "domain-69xo4x-story"
+      },
+      {
+        "source": "system-architecture",
+        "target": "ontology-story"
+      },
+      {
+        "source": "system-architecture",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "system-architecture",
+        "target": "gpu-story"
+      },
+      {
+        "source": "system-architecture",
+        "target": "2026-07-09-ep37-ai-6-meta-pk-btbsji"
+      },
+      {
+        "source": "system-architecture",
+        "target": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz"
+      },
+      {
+        "source": "system-architecture",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "system-architecture",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "system-architecture",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "system-architecture",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "palantir-story",
+        "target": "ontology-story"
+      },
+      {
+        "source": "palantir-story",
+        "target": "domain-69xo4x-story"
+      },
+      {
+        "source": "palantir-story",
+        "target": "gpu-story"
+      },
+      {
+        "source": "palantir-story",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "palantir-story",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "palantir-story",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "palantir-story",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "ontology-story",
+        "target": "domain-69xo4x-story"
+      },
+      {
+        "source": "ontology-story",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "ontology-story",
+        "target": "gpu-story"
+      },
+      {
+        "source": "ontology-story",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "ontology-story",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "ontology-story",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "domain-69xo4x-story",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "domain-69xo4x-story",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "domain-69xo4x-story",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "2026-07-09-ep37-ai-6-meta-pk-btbsji"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "gpu-story"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "target": "gpu-story"
+      },
+      {
+        "source": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "gpu-story",
+        "target": "domain-5znhll-story"
+      },
+      {
+        "source": "gpu-story",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "gpu-story",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "gpu-story",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "domain-5znhll-story",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "domain-5znhll-story",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "domain-5znhll-story",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "知识地图",
+        "target": "云计算架构师路线图-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "代码仓库学习-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "AI技术学习"
+      },
+      {
+        "source": "知识地图",
+        "target": "西城微科小程序-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "启明云端小程序-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "华润审图-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "市场调研-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "宝洁搜索验证-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "小贝Ball世界杯-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "世界杯静态知识库_20260706-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "享道笔记-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "百度云产品技术文档-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "伐谋Skills-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "技术方案-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "图生图解决方案-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "BRTC-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "小度iot-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "标准文档-索引"
+      },
+      {
+        "source": "知识地图",
+        "target": "会议纪要-索引"
+      }
+    ],
+    "categories": [
+      {
+        "name": "知识地图",
+        "color": "#B5A284"
+      },
+      {
+        "name": "自我成长",
+        "color": "#6B8E9F"
+      },
+      {
+        "name": "客户项目",
+        "color": "#D97757"
+      },
+      {
+        "name": "平台与方案",
+        "color": "#8B9D77"
+      },
+      {
+        "name": "会议纪要",
+        "color": "#C4956C"
+      },
+      {
+        "name": "归档",
+        "color": "#9B8C7A"
+      }
+    ]
+  },
+  "notesList": [
+    {
+      "id": "华润&百度AI图像检测分析报告_最终版 1",
+      "title": "华润&百度AI图像检测分析报告_最终版 1",
+      "domain": "归档",
+      "tags": [
+        "状态/归档"
+      ],
+      "date": "",
+      "status": "归档",
+      "type": "报告",
+      "degree": 1
+    },
+    {
+      "id": "worldcup_latest_results",
+      "title": "World Cup Latest Results",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "worldcup_safe_prediction_context",
+      "title": "World Cup Safe Prediction Context",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "百度云&佛山",
+      "title": "百度云&佛山",
+      "domain": "归档",
+      "tags": [
+        "类型/报告",
+        "领域/政企合作"
+      ],
+      "date": "2026-06-16",
+      "status": "draft",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "worldcup_players",
+      "title": "World Cup Players",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 12
+    },
+    {
+      "id": "worldcup_live_snapshot",
+      "title": "World Cup Live Snapshot",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "worldcup_teams",
+      "title": "World Cup Teams",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "worldcup_history",
+      "title": "World Cup History",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "worldcup_prediction_context",
+      "title": "World Cup Prediction Context",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "worldcup_today_schedule",
+      "title": "World Cup Today Schedule",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "worldcup_rules",
+      "title": "World Cup Rules",
+      "domain": "归档",
+      "tags": [
+        "小贝Ball世界杯"
+      ],
+      "date": "",
+      "status": "archived",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "享道笔记-索引",
+      "title": "享道笔记-索引",
+      "domain": "客户项目",
+      "tags": [
+        "享道",
+        "索引",
+        "MOC"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 23
+    },
+    {
+      "id": "typeless输出案例",
+      "title": "启明 WebCoding · DuMate+FDE 接入 CAD 定制需求 POC 对话记录",
+      "domain": "客户项目",
+      "tags": [
+        "DuMate",
+        "FDE",
+        "飞书",
+        "CAD",
+        "POC"
+      ],
+      "date": "2026-08-04",
+      "status": "active",
+      "type": "案例",
+      "degree": 4
+    },
+    {
+      "id": "vibe-coding-keypad-market-report",
+      "title": "Vibe Coding 小键盘产品市场调研报告",
+      "domain": "客户项目",
+      "tags": [
+        "Vibe Coding",
+        "市场调研",
+        "小键盘",
+        "百度智能云",
+        "DuMate"
+      ],
+      "date": "2026-08-19",
+      "status": "active",
+      "type": "报告",
+      "degree": 4
+    },
+    {
+      "id": "启明webcoding-索引",
+      "title": "启明 WebCoding 项目索引",
+      "domain": "客户项目",
+      "tags": [
+        "启明webcoding",
+        "索引",
+        "MOC"
+      ],
+      "date": "2026-08-04",
+      "status": "active",
+      "type": "索引",
+      "degree": 8
+    },
+    {
+      "id": "华润审图-索引",
+      "title": "华润审图 索引",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "AI图像检测",
+        "索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 26
+    },
+    {
+      "id": "数据集说明",
+      "title": "数据集说明",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "双阈值",
+        "数据集说明"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "华润&百度AI图像检测分析报告_最终版",
+      "title": "华润&百度AI图像检测分析报告_最终版",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "AI图像检测",
+        "图像特征检索"
+      ],
+      "date": "2026-06-16",
+      "status": "active",
+      "type": "报告",
+      "degree": 13
+    },
+    {
+      "id": "华润&百度AI图像检测分析报告_双阈值版",
+      "title": "华润&百度AI图像检测分析报告_双阈值版",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "AI图像检测",
+        "双阈值",
+        "聚类"
+      ],
+      "date": "2026-06-16",
+      "status": "archived",
+      "type": "报告",
+      "degree": 15
+    },
+    {
+      "id": "华润&百度AI图像检测分析报告",
+      "title": "华润&百度AI图像检测分析报告",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "AI图像检测",
+        "图像特征检索"
+      ],
+      "date": "2026-06-16",
+      "status": "archived",
+      "type": "报告",
+      "degree": 14
+    },
+    {
+      "id": "华润&百度AI图像检测分析报告_V1",
+      "title": "华润&百度AI图像检测分析报告_V1",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "AI图像检测",
+        "图像特征检索"
+      ],
+      "date": "2026-06-16",
+      "status": "archived",
+      "type": "报告",
+      "degree": 14
+    },
+    {
+      "id": "华润&百度AI图像检测分析报告_V1_昆仑芯版",
+      "title": "华润&百度AI图像检测分析报告_V1_昆仑芯版",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "AI图像检测",
+        "昆仑芯XPU"
+      ],
+      "date": "2026-06-16",
+      "status": "archived",
+      "type": "报告",
+      "degree": 14
+    },
+    {
+      "id": "数据说明",
+      "title": "数据说明",
+      "domain": "客户项目",
+      "tags": [
+        "华润",
+        "双阈值",
+        "数据说明"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "启明云端小程序验收",
+      "title": "启明云端小程序验收",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "iteration-prd-启明足球",
+      "title": "iteration-prd-启明足球",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/项目文档",
+        "类型/PRD"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 12
+    },
+    {
+      "id": "启明云端小程序-索引",
+      "title": "启明云端小程序记录索引",
+      "domain": "客户项目",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 74
+    },
+    {
+      "id": "6.15会议纪要",
+      "title": "6.15会议纪要",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/项目文档",
+        "类型/会议纪要"
+      ],
+      "date": "2026-06-15",
+      "status": "active",
+      "type": "会议",
+      "degree": 6
+    },
+    {
+      "id": "小贝 Ball 世界杯数据接口与实时比分能力交付报告",
+      "title": "小贝 Ball 世界杯数据接口与实时比分能力交付报告",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/报告",
+        "足球数据"
+      ],
+      "date": "2026-07-03",
+      "status": "active",
+      "type": "报告",
+      "degree": 6
+    },
+    {
+      "id": "device-provisioning-design",
+      "title": "device-provisioning-design",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "蓝牙协议版本记录",
+      "title": "蓝牙协议版本记录",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "当天比赛的比分数据（全量）",
+      "title": "当天比赛的比分数据（全量）",
+      "domain": "客户项目",
+      "tags": [
+        "项目/启明云端",
+        "类型/笔记",
+        "足球数据",
+        "接口文档"
+      ],
+      "date": "2026-05-13",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "worldcup_latest_results_full_report",
+      "title": "2026世界杯API最新拉取结果完整报告",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "API",
+        "数据拉取",
+        "小贝Ball"
+      ],
+      "date": "2026-06-29",
+      "status": "active",
+      "type": "报告",
+      "degree": 4
+    },
+    {
+      "id": "西城微科独立部署_百度智能云价格测算",
+      "title": "西城微科小程序 · 百度智能云独立部署价格测算",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研",
+        "西城微科",
+        "百度智能云",
+        "BCC",
+        "BOS",
+        "成本估算"
+      ],
+      "date": "2026-07-26",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "箭牌卫浴AI模块市场调研正式汇报_2026-07-10",
+      "title": "箭牌卫浴AI模块市场调研正式汇报",
+      "domain": "客户项目",
+      "tags": [
+        "箭牌",
+        "卫浴",
+        "AI",
+        "汇报"
+      ],
+      "date": "2026-07-10",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "市场调研-索引",
+      "title": "市场调研-索引",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研",
+        "客户行业",
+        "MOC"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 65
+    },
+    {
+      "id": "P800模型适配文档",
+      "title": "P800模型适配文档",
+      "domain": "客户项目",
+      "tags": [
+        "P800",
+        "模型适配",
+        "多模态",
+        "视觉",
+        "语音"
+      ],
+      "date": "2026-07-13",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "RAG-LLM-WIKI",
+      "title": "从 RAG 到 LLM-Wiki：外部知识如何成为 Agent 的可演化环境",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研"
+      ],
+      "date": "",
+      "status": "maintained",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "内部-佛山装备产业与家居产业调研",
+      "title": "内部-佛山装备产业与家居产业调研",
+      "domain": "客户项目",
+      "tags": [
+        "佛山",
+        "装备",
+        "家居",
+        "泛家居",
+        "市场调研"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "联想懂的的智能体平台需求分析报告",
+      "title": "联想懂的智能体平台需求分析报告",
+      "domain": "客户项目",
+      "tags": [
+        "联想懂的",
+        "智能体平台",
+        "客户需求",
+        "物联网"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "报告",
+      "degree": 3
+    },
+    {
+      "id": "DDR5-5600_64G服务器内存条涨价测算说明_正式版",
+      "title": "DDR5-5600 64G服务器内存条涨价测算说明",
+      "domain": "客户项目",
+      "tags": [
+        "DRAM",
+        "内存",
+        "涨价",
+        "测算"
+      ],
+      "date": "2026-07-09",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "内部-佛山家电市场",
+      "title": "内部-佛山家电市场",
+      "domain": "客户项目",
+      "tags": [
+        "佛山",
+        "家电",
+        "市场调研",
+        "百度智能云"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "混合云模型能力文档",
+      "title": "混合云模型能力文档",
+      "domain": "客户项目",
+      "tags": [
+        "P800",
+        "混合云",
+        "模型能力",
+        "适配"
+      ],
+      "date": "2026-07-13",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "AI闹钟市场调研报告_2026-07-09",
+      "title": "AI闹钟市场调研报告",
+      "domain": "客户项目",
+      "tags": [
+        "AI闹钟",
+        "市场调研",
+        "消费硬件",
+        "百度智能云"
+      ],
+      "date": "2026-07-09",
+      "status": "active",
+      "type": "报告",
+      "degree": 6
+    },
+    {
+      "id": "Palantir-Ontology-与-百度胜算-调研简报",
+      "title": "从订单延期到运营闭环：Palantir Ontology 与百度胜算调研",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研"
+      ],
+      "date": "2026-07-22",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "AC28835_P800_DeepSeek-V4-Flash_双机16卡性能与回本测算",
+      "title": "AC28835 P800 双机 16 卡 DeepSeek V4 Flash 性能与回本测算",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研",
+        "P800",
+        "DeepSeek",
+        "成本测算",
+        "回本周期"
+      ],
+      "date": "2026-07-24",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "云服务报价分析",
+      "title": "云服务报价分析",
+      "domain": "客户项目",
+      "tags": [
+        "成本测算",
+        "百度智能云",
+        "报价"
+      ],
+      "date": "2026-07-28",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "西城微科 秒哒标准版成本估算",
+      "title": "秒哒标准版成本估算",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研",
+        "秒哒",
+        "成本估算",
+        "西城微科"
+      ],
+      "date": "2026-07-26",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "P800适配模型边界",
+      "title": "P800适配模型边界",
+      "domain": "客户项目",
+      "tags": [
+        "P800",
+        "模型",
+        "适配边界"
+      ],
+      "date": "2026-07-13",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "箭牌卫浴AI模块市场调研",
+      "title": "箭牌卫浴AI模块市场调研",
+      "domain": "客户项目",
+      "tags": [
+        "箭牌",
+        "卫浴",
+        "AI",
+        "市场调研"
+      ],
+      "date": "2026-07-10",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "大模型云厂商切入3D打印行业调研报告",
+      "title": "大模型云厂商切入 3D 打印行业调研报告",
+      "domain": "客户项目",
+      "tags": [
+        "市场调研",
+        "3D打印",
+        "文生图",
+        "千帆",
+        "行业分析"
+      ],
+      "date": "2026-07-23",
+      "status": "active",
+      "type": "报告",
+      "degree": 6
+    },
+    {
+      "id": "DuMate_vs_库库AI_竞品精简版 ",
+      "title": "DuMate vs 库库AI：竞品精简对照",
+      "domain": "客户项目",
+      "tags": [
+        "竞品分析",
+        "DuMate",
+        "库库AI"
+      ],
+      "date": "2026-08-17",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "从DRAM涨价到AI硬件下半场_播客心得与行业理解",
+      "title": "从DRAM涨价到AI硬件下半场",
+      "domain": "客户项目",
+      "tags": [
+        "AI硬件",
+        "DRAM",
+        "产业链",
+        "行业理解"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "ppt内容方案",
+      "title": "ppt内容方案",
+      "domain": "客户项目",
+      "tags": [
+        "PPT",
+        "AI玩具",
+        "渠道大会",
+        "百度智能云"
+      ],
+      "date": "2026-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "从想象到实物_3D打印行业故事线",
+      "title": "从想象到实物：3D打印行业故事线",
+      "domain": "客户项目",
+      "tags": [
+        "3D打印",
+        "图生3D",
+        "AI生成",
+        "行业理解"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "P800 混合云模型能力与适配文档",
+      "title": "P800 混合云模型能力与适配文档",
+      "domain": "客户项目",
+      "tags": [
+        "P800",
+        "混合云",
+        "模型能力",
+        "适配"
+      ],
+      "date": "2026-07-14",
+      "status": "active",
+      "type": "笔记",
+      "degree": 17
+    },
+    {
+      "id": "websocket-image-adaptation-update_1782289711810",
+      "title": "websocket-image-adaptation-update_1782289711810",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "迭代_v1.4",
+      "title": "迭代_v1.4",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-04",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "WebSocket API 迁移报告",
+      "title": "WebSocket API 迁移报告",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "报告",
+      "degree": 25
+    },
+    {
+      "id": "西城微科小程序-索引",
+      "title": "西城微科小程序索引",
+      "domain": "客户项目",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 159
+    },
+    {
+      "id": "迭代_v2.3",
+      "title": "迭代_v2.3",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-02-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "sdk-语音识别失败",
+      "title": "sdk-语音识别失败",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 24
+    },
+    {
+      "id": "自定义资源收费",
+      "title": "秒哒自定义资源收费标准",
+      "domain": "客户项目",
+      "tags": [
+        "西城微科",
+        "秒哒",
+        "收费标准"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "迭代_v2.6",
+      "title": "迭代_v2.6",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "websocket api验证",
+      "title": "websocket api验证",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "迭代_v1.1_1",
+      "title": "迭代_v1.1_1",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "迭代_v1.5",
+      "title": "迭代_v1.5",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-05",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "迭代_v2.2",
+      "title": "迭代_v2.2",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-02-02",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "system-architecture-current-report",
+      "title": "智能健康助手小程序系统架构现状报告",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/报告"
+      ],
+      "date": "2026-06-26",
+      "status": "active",
+      "type": "报告",
+      "degree": 11
+    },
+    {
+      "id": "sdk-websocket接入图像识别测试",
+      "title": "sdk-websocket接入图像识别测试",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "sdk接入-小程序权限",
+      "title": "sdk接入-小程序权限",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "秒哒域名配置",
+      "title": "秒哒域名配置",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 12
+    },
+    {
+      "id": "20260728-112109-营养秤模块联调Demo",
+      "title": "营养秤模块联调 Demo",
+      "domain": "客户项目",
+      "tags": [
+        "西城微科小程序",
+        "营养秤",
+        "联调",
+        "API"
+      ],
+      "date": "2026-07-28",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "用户返回问题集迭代_v1",
+      "title": "用户返回问题集迭代_v1",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "西城微科厨房秤小程序 — 系统架构与接口设计报告",
+      "title": "西城微科厨房秤小程序 — 系统架构与接口设计报告",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "报告",
+      "degree": 12
+    },
+    {
+      "id": "秒哒端确认后端资源提案",
+      "title": "秒哒端确认后端资源提案",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/技术方案"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "项目技术文档_v1.8",
+      "title": "项目技术文档_v1.8",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "2026-01-08",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "迭代_v1.8",
+      "title": "迭代_v1.8",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-08",
+      "status": "active",
+      "type": "笔记",
+      "degree": 16
+    },
+    {
+      "id": "蓝牙模块确认——2",
+      "title": "蓝牙模块确认——2",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "iteration-prd",
+      "title": "iteration-prd",
+      "domain": "客户项目",
+      "tags": [
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "秒哒开发最佳实践",
+      "title": "秒哒开发最佳实践",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/最佳实践"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "PRD_西城微科小程序_V1.0",
+      "title": "PRD_西城微科小程序_V1.0",
+      "domain": "客户项目",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 37
+    },
+    {
+      "id": "websocket-migration-handoff_1782269687392",
+      "title": "websocket-migration-handoff_1782269687392",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "迭代时间线",
+      "title": "西城微科小程序迭代时间线",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目时间线"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 64
+    },
+    {
+      "id": "提案",
+      "title": "提案",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/技术方案"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "websocket-api-update-cloud-agent-handoff_1782272638564",
+      "title": "websocket-api-update-cloud-agent-handoff_1782272638564",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 12
+    },
+    {
+      "id": "迭代_v1.9",
+      "title": "迭代_v1.9",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-09",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "蓝牙协议迭代_sdk替换",
+      "title": "蓝牙协议迭代_sdk替换",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 17
+    },
+    {
+      "id": "秒哒实践分享演讲稿",
+      "title": "秒哒实践分享演讲稿",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/最佳实践"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "迭代_v2.5",
+      "title": "迭代_v2.5",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 17
+    },
+    {
+      "id": "迭代_v1.2",
+      "title": "迭代_v1.2",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-02",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "迭代_v1.1_2",
+      "title": "迭代_v1.1_2",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "西城微科资源消耗预估",
+      "title": "西城微科资源消耗预估",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "2026-07-26",
+      "status": "active",
+      "type": "笔记",
+      "degree": 16
+    },
+    {
+      "id": "迭代_v3.0",
+      "title": "迭代_v3.0",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "任务完成度与卡点-BRTC接入微信小程序需要专业认证",
+      "title": "任务完成度与卡点-BRTC接入微信小程序需要专业认证",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 29
+    },
+    {
+      "id": "迭代_v1.6",
+      "title": "迭代_v1.6",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "迭代_v2.1",
+      "title": "迭代_v2.1",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-02-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "健康称品类后端数据展示",
+      "title": "健康称品类后端数据展示",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "迭代_v3.1",
+      "title": "迭代_v3.1",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "西城微科小程序类目认证待办",
+      "title": "西城微科小程序类目认证待办",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "迭代_v2.0",
+      "title": "迭代_v2.0",
+      "domain": "客户项目",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 17
+    },
+    {
+      "id": "蓝牙协议",
+      "title": "蓝牙协议",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 33
+    },
+    {
+      "id": "蓝牙协议确认——3",
+      "title": "蓝牙协议确认——3",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "迭代_v2.4",
+      "title": "迭代_v2.4",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "迭代_v1.3",
+      "title": "迭代_v1.3",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/迭代记录"
+      ],
+      "date": "2026-01-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "蓝牙模块确认代码",
+      "title": "蓝牙模块确认代码",
+      "domain": "客户项目",
+      "tags": [
+        "项目/西城微科",
+        "类型/项目文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 16
+    },
+    {
+      "id": "世界杯静态知识库_20260706-索引",
+      "title": "世界杯静态知识库_20260706-索引",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "静态知识库",
+        "索引",
+        "MOC"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "索引",
+      "degree": 35
+    },
+    {
+      "id": "player_quality_report_latest",
+      "title": "World Cup Player Quality Report",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "球员",
+        "质量报告"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "百度千帆 AI 搜索模块 — 成本测算与选型报告",
+      "title": "百度千帆 AI 搜索模块 — 成本测算与选型报告",
+      "domain": "客户项目",
+      "tags": [
+        "千帆",
+        "AI搜索",
+        "成本测算",
+        "选型"
+      ],
+      "date": "2026-07-07",
+      "status": "active",
+      "type": "报告",
+      "degree": 6
+    },
+    {
+      "id": "百度千帆AI搜索_API参考",
+      "title": "百度千帆AI搜索_API参考",
+      "domain": "客户项目",
+      "tags": [
+        "千帆",
+        "AI搜索",
+        "API参考"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "宝洁搜索验证-索引",
+      "title": "宝洁搜索验证 索引",
+      "domain": "客户项目",
+      "tags": [
+        "宝洁",
+        "百度搜索",
+        "索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 20
+    },
+    {
+      "id": "宝洁中国百度搜索验证",
+      "title": "宝洁中国百度搜索验证",
+      "domain": "客户项目",
+      "tags": [
+        "宝洁",
+        "百度搜索",
+        "千帆",
+        "API测试"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "酷得机芯-索引",
+      "title": "酷得机芯 · 索引",
+      "domain": "客户项目",
+      "tags": [
+        "酷得机芯",
+        "索引",
+        "客户项目"
+      ],
+      "date": "2026-08-13",
+      "status": "active",
+      "type": "索引",
+      "degree": 5
+    },
+    {
+      "id": "修改方案说明",
+      "title": "酷得机芯 RTOS(Altos) SDK 修复说明",
+      "domain": "客户项目",
+      "tags": [
+        "酷得机芯",
+        "BRTC",
+        "RTOS",
+        "SDK",
+        "长期记忆",
+        "深度推理"
+      ],
+      "date": "2026-08-13",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "小贝 Ball 足球赛事 API 文档",
+      "title": "小贝 Ball 足球赛事 API 文档",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "赛事API",
+        "数据接口"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "RTC 知识库使用配置文档",
+      "title": "RTC 知识库使用配置文档",
+      "domain": "客户项目",
+      "tags": [
+        "RTC",
+        "知识库",
+        "世界杯",
+        "RAG"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 24
+    },
+    {
+      "id": "小贝Ball世界杯-索引",
+      "title": "小贝Ball世界杯-索引",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "索引",
+        "MOC"
+      ],
+      "date": "2026-07-03",
+      "status": "active",
+      "type": "索引",
+      "degree": 64
+    },
+    {
+      "id": "final_report",
+      "title": "世界杯实时接口监听报告（最终）",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "实时监听",
+        "归档"
+      ],
+      "date": "2026-07-03",
+      "status": "archived",
+      "type": "报告",
+      "degree": 6
+    },
+    {
+      "id": "latest_report",
+      "title": "世界杯实时接口监听报告（最新）",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "实时监听",
+        "归档"
+      ],
+      "date": "2026-07-03",
+      "status": "archived",
+      "type": "报告",
+      "degree": 6
+    },
+    {
+      "id": "worldcup_latest_results",
+      "title": "World Cup Latest Results",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "赛果",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_safe_prediction_context",
+      "title": "World Cup Safe Prediction Context",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "预测",
+        "安全",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_players",
+      "title": "World Cup Players",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "球员",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 22
+    },
+    {
+      "id": "worldcup_live_snapshot",
+      "title": "World Cup Live Snapshot",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "实时",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 22
+    },
+    {
+      "id": "worldcup_teams",
+      "title": "World Cup Teams",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "球队",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_history",
+      "title": "World Cup History",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "历史",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_prediction_context",
+      "title": "World Cup Prediction Context",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "预测",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_today_schedule",
+      "title": "World Cup Today Schedule",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "赛程",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_rules",
+      "title": "World Cup Rules",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "赛制",
+        "知识库"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 21
+    },
+    {
+      "id": "worldcup_raw_api_source_archive",
+      "title": "世界杯 API 原始数据溯源归档",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "API溯源",
+        "原始数据"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "worldcup_customer_delivery_report_20260703",
+      "title": "小贝Ball世界杯数据接口与实时比分能力交付报告",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "客户交付",
+        "实时比分"
+      ],
+      "date": "2026-07-03",
+      "status": "active",
+      "type": "报告",
+      "degree": 9
+    },
+    {
+      "id": "worldcup_customer_data_flow_report",
+      "title": "小贝Ball世界杯数据来源与处理流程客户说明报告",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "数据流",
+        "处理流程"
+      ],
+      "date": "2026-07-01",
+      "status": "active",
+      "type": "报告",
+      "degree": 8
+    },
+    {
+      "id": "worldcup_match_api_spec",
+      "title": "小贝 Ball 足球赛事 API 规范",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "赛事API",
+        "接口规范"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "match_82111_realtime_monitor_report",
+      "title": "世界杯实时数据监听归档报告：Schweiz vs Algerien",
+      "domain": "客户项目",
+      "tags": [
+        "世界杯",
+        "实时监听",
+        "OpenLigaDB",
+        "Onside"
+      ],
+      "date": "2026-07-03",
+      "status": "active",
+      "type": "报告",
+      "degree": 10
+    },
+    {
+      "id": "威盛康-索引",
+      "title": "威盛康-索引",
+      "domain": "客户项目",
+      "tags": [
+        "威盛康",
+        "索引",
+        "AIoT",
+        "蓝牙"
+      ],
+      "date": "2026-08-03",
+      "status": "active",
+      "type": "索引",
+      "degree": 11
+    },
+    {
+      "id": "威盛康 AI 营养秤接入方案",
+      "title": "威盛康 AI 营养秤接入方案",
+      "domain": "客户项目",
+      "tags": [
+        "蓝牙",
+        "实时音视频",
+        "技术方案",
+        "AIoT",
+        "威盛康"
+      ],
+      "date": "2026-07-31",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "DuMate-CRM-MCP-完整案例",
+      "title": "DuMate 接入 CRM MCP：完整案例",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "MCP",
+        "CRM",
+        "案例",
+        "Connector"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "案例",
+      "degree": 13
+    },
+    {
+      "id": "DuMate×伐谋联合案例",
+      "title": "DuMate × 伐谋联合案例",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "伐谋",
+        "联合演示",
+        "公有云",
+        "算法优化",
+        "零售预测"
+      ],
+      "date": "2026-08-10",
+      "status": "active",
+      "type": "案例",
+      "degree": 10
+    },
+    {
+      "id": "DumateFDE-索引",
+      "title": "DumateFDE · 索引",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "索引",
+        "案例"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "索引",
+      "degree": 27
+    },
+    {
+      "id": "DuMate-GitHub研发交付-完整案例",
+      "title": "DuMate 接入 GitHub 研发交付：完整案例",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "GitHub",
+        "MCP",
+        "研发交付",
+        "案例"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "案例",
+      "degree": 16
+    },
+    {
+      "id": "DuMate×百度网盘联合案例-兴齐眼药新药研发",
+      "title": "DuMate × 百度网盘 联合案例 — 兴齐眼药新药研发",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "百度网盘",
+        "案例",
+        "眼药研发",
+        "文档管理"
+      ],
+      "date": "2026-08-17",
+      "status": "active",
+      "type": "案例",
+      "degree": 6
+    },
+    {
+      "id": "企业内SKILL管理平台架构",
+      "title": "企业内SKILL管理平台架构",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "SKILL管理",
+        "架构设计",
+        "平台方案"
+      ],
+      "date": "2026-08-07",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "DuaMatex秒哒联合案例",
+      "title": "DuMate × 秒哒 联合案例（案例集）",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "秒哒",
+        "案例",
+        "低代码"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "案例",
+      "degree": 10
+    },
+    {
+      "id": "DuMate × 伐谋 联合案例",
+      "title": "DuMate × 伐谋联合案例",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "伐谋",
+        "联合演示",
+        "公有云",
+        "算法优化",
+        "零售预测"
+      ],
+      "date": "2026-08-10",
+      "status": "active",
+      "type": "案例",
+      "degree": 7
+    },
+    {
+      "id": "dumate x 灵医",
+      "title": "dumate x 灵医",
+      "domain": "平台与方案",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 0
+    },
+    {
+      "id": "星辰科技 · 拜访简报",
+      "title": "星辰科技 · 拜访简报",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "CRM",
+        "客户拜访",
+        "案例"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "DuMate-GitHub研发交付-仓库模拟与Git概念说明",
+      "title": "ShopFlow v2.6 仓库模拟与 Git 研发流程说明",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "GitHub",
+        "Git",
+        "电商",
+        "研发交付"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "DuMate×百度网盘联合案例",
+      "title": "DuMate × 百度网盘 联合案例",
+      "domain": "平台与方案",
+      "tags": [
+        "DuMate",
+        "百度网盘",
+        "案例",
+        "项目文档管家"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "案例",
+      "degree": 14
+    },
+    {
+      "id": "标准文档-索引",
+      "title": "标准文档索引",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/索引",
+        "标准文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 27
+    },
+    {
+      "id": "技术全览",
+      "title": "技术全览",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/BRTC",
+        "类型/技术文档"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "BRTC-索引",
+      "title": "BRTC索引",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 15
+    },
+    {
+      "id": "产品文档总览",
+      "title": "百度智能云产品技术文档总览",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "产品文档",
+        "技术手册",
+        "索引"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 20
+    },
+    {
+      "id": "计算服务-BCC云服务器",
+      "title": "计算服务 — BCC云服务器",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "计算",
+        "BCC",
+        "GPU",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "数据库服务-RDS与GaiaDB",
+      "title": "数据库服务 — RDS与GaiaDB",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "数据库",
+        "RDS",
+        "GaiaDB",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "存储服务-BOS对象存储",
+      "title": "存储服务 — BOS对象存储",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "存储",
+        "BOS",
+        "对象存储",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "安全服务-WAF与DDoS防护",
+      "title": "安全服务 — WAF与DDoS防护",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "安全",
+        "WAF",
+        "DDoS",
+        "主机安全",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "网络服务-VPC与CDN",
+      "title": "网络服务 — VPC与CDN",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "网络",
+        "VPC",
+        "CDN",
+        "负载均衡",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "百度云产品技术文档-索引",
+      "title": "百度云产品技术文档索引",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/索引",
+        "云计算"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 101
+    },
+    {
+      "id": "容器服务-CCE",
+      "title": "容器服务 — CCE",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "容器",
+        "CCE",
+        "Kubernetes",
+        "微服务",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "范例日报",
+      "title": "范例日报",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/百度云"
+      ],
+      "date": "",
+      "status": "进行中",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "AI服务-千帆与文心大模型",
+      "title": "AI服务 — 千帆与文心大模型",
+      "domain": "平台与方案",
+      "tags": [
+        "百度云",
+        "AI",
+        "大模型",
+        "千帆",
+        "文心一言",
+        "AppBuilder",
+        "竞品对比"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 20
+    },
+    {
+      "id": "07-wechat-reminders",
+      "title": "微信一次性订阅提醒",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "微信",
+        "订阅消息",
+        "提醒"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "README",
+      "title": "模块化系统说明书目录",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "系统说明书",
+        "索引",
+        "MOC"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "文档",
+      "degree": 22
+    },
+    {
+      "id": "03-rtc-ai-photo-recognition",
+      "title": "百度 BRTC AI 与拍照识图",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "BRTC",
+        "拍照识图",
+        "WebSocket"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "02-device-binding-license",
+      "title": "BLE 设备、绑定与 License 激活",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "BLE",
+        "设备绑定",
+        "License"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "04-family-weighing-nutrition",
+      "title": "资料、家庭成员、称重与营养分析",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "营养分析",
+        "家庭成员",
+        "称重"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "06-recipe-sharing-image-lifecycle",
+      "title": "菜谱、公开分享与图片生命周期",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "菜谱",
+        "分享",
+        "图片生命周期"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "05-chat-history-stats",
+      "title": "AI 问答、对话历史与营养统计",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "AI问答",
+        "对话历史",
+        "统计"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "秒哒小程序迁移指南",
+      "title": "AI 营养秤小程序迁移指南",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "秒哒",
+        "迁移",
+        "交付"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "手册",
+      "degree": 7
+    },
+    {
+      "id": "00-system-overview",
+      "title": "系统总架构与端到端流程",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "架构",
+        "系统说明书"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "01-login-auth-permissions",
+      "title": "登录、身份认证与权限控制",
+      "domain": "平台与方案",
+      "tags": [
+        "西城微科小程序",
+        "登录",
+        "权限",
+        "认证"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "图生图解决方案-索引",
+      "title": "图生图解决方案索引",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 33
+    },
+    {
+      "id": "report",
+      "title": "report",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/图生图",
+        "类型/技术方案"
+      ],
+      "date": "2026-06-15",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "图生图验证_带成本对比",
+      "title": "图生图验证_带成本对比",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/图生图",
+        "类型/技术方案"
+      ],
+      "date": "2026-06-12",
+      "status": "active",
+      "type": "笔记",
+      "degree": 17
+    },
+    {
+      "id": "时延对比",
+      "title": "时延对比",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/图生图",
+        "类型/技术方案"
+      ],
+      "date": "2026-06-12",
+      "status": "active",
+      "type": "笔记",
+      "degree": 13
+    },
+    {
+      "id": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考",
+      "title": "百度千帆 flux.1-schnell 图生图能力验证报告与调试参考",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/图生图",
+        "类型/技术方案"
+      ],
+      "date": "2026-06-12",
+      "status": "active",
+      "type": "报告",
+      "degree": 18
+    },
+    {
+      "id": "vod测试",
+      "title": "vod测试",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/图生图",
+        "类型/技术方案"
+      ],
+      "date": "2026-06-15",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "主备双节点资源推荐与五折成本方案",
+      "title": "主备双节点资源推荐与五折成本方案",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/小度iot",
+        "类型/分析"
+      ],
+      "date": "2026-07-08",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "小度iot-索引",
+      "title": "小度iot索引",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 22
+    },
+    {
+      "id": "百度智能云产品定价参考",
+      "title": "百度智能云产品定价参考",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/小度iot",
+        "类型/学习笔记"
+      ],
+      "date": "2026-07-08",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "小度IoT平台技术优势与客户自研平台对比报告",
+      "title": "小度IoT平台技术优势与客户自研平台对比报告",
+      "domain": "平台与方案",
+      "tags": [
+        "领域/小度iot",
+        "类型/报告"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "报告",
+      "degree": 8
+    },
+    {
+      "id": "伐谋终端命令集",
+      "title": "伐谋终端命令集",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "CLI",
+        "命令集"
+      ],
+      "date": "",
+      "status": "draft",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "百度伐谋技术栈调研报告",
+      "title": "百度伐谋技术栈调研报告",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "技术调研",
+        "技术栈",
+        "进化计算"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "报告",
+      "degree": 8
+    },
+    {
+      "id": "约束后Prompt",
+      "title": "约束后Prompt",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "prompt",
+        "深度学习",
+        "约束"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "伐谋Skills问题排查",
+      "title": "伐谋Skills问题排查",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "问题排查",
+        "指南"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "EXP-20260706141426-ovfz52_神经网络0分问题排查记录",
+      "title": "EXP-20260706141426-ovfz52 神经网络0分问题排查记录",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "报错定位",
+        "神经网络",
+        "深度学习"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 12
+    },
+    {
+      "id": "屈臣氏伐谋PoC项目知识文档_按Case拆分",
+      "title": "屈臣氏 × 百度智能云伐谋 PoC 项目知识文档（按 Case 拆分版）",
+      "domain": "平台与方案",
+      "tags": [
+        "屈臣氏",
+        "PoC",
+        "知识文档",
+        "补货",
+        "Planogram"
+      ],
+      "date": "2026-07-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 12
+    },
+    {
+      "id": "FaMou-CLI完整操作指南",
+      "title": "FaMou-CLI完整操作指南",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "CLI",
+        "操作指南"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "手册",
+      "degree": 13
+    },
+    {
+      "id": "伐谋vs Hermes自进化Agent技术对比",
+      "title": "百度伐谋 vs Hermes Agent 技术方案对比报告",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "Hermes",
+        "技术对比",
+        "自进化Agent"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "技术",
+      "degree": 6
+    },
+    {
+      "id": "代理评估器",
+      "title": "代理评估器",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "评估器",
+        "代理评估",
+        "架构"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "屈臣氏伐谋问题集",
+      "title": "屈臣氏伐谋问题集",
+      "domain": "平台与方案",
+      "tags": [
+        "屈臣氏",
+        "问题排查",
+        "私有化部署"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "0703问题",
+      "title": "0703问题",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "问题排查",
+        "config",
+        "prompt"
+      ],
+      "date": "2026-07-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "日志排查",
+      "title": "日志排查",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "日志",
+        "排错",
+        "k8s"
+      ],
+      "date": "2026-07-15",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "百度伐谋最佳实践白皮书",
+      "title": "百度伐谋最佳实践白皮书",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "最佳实践",
+        "白皮书",
+        "落地"
+      ],
+      "date": "2026-06-15",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "FaMou（伐谋）零售需求预测方案",
+      "title": "FaMou_使用流程说明",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "使用流程",
+        "最佳实践"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "屈臣氏伐谋POG项目知识文档",
+      "title": "屈臣氏 × 百度智能云伐谋 POG 项目知识文档",
+      "domain": "平台与方案",
+      "tags": [
+        "屈臣氏",
+        "POG",
+        "知识文档",
+        "Planogram",
+        "补货"
+      ],
+      "date": "2026-07-02",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "伐谋Skills完整指南",
+      "title": "伐谋Skills完整指南",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "Skills",
+        "指南"
+      ],
+      "date": "2026-06-03",
+      "status": "active",
+      "type": "手册",
+      "degree": 15
+    },
+    {
+      "id": "伐谋Skills-索引",
+      "title": "伐谋Skills-索引",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "索引",
+        "Agent平台"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 91
+    },
+    {
+      "id": "屈臣氏伐谋问题集_整理版",
+      "title": "屈臣氏伐谋问题集（整理版）",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "私有化部署",
+        "问题排查",
+        "屈臣氏",
+        "资源管理"
+      ],
+      "date": "2026-07-08",
+      "status": "active",
+      "type": "笔记",
+      "degree": 36
+    },
+    {
+      "id": "EXP-20260702154920-RL02OJ报错定位反馈",
+      "title": "EXP-20260702154920-RL02OJ报错定位反馈",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "报错定位",
+        "日志",
+        "代码生成"
+      ],
+      "date": "2026-07-08",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "伐谋操作手册",
+      "title": "伐谋操作手册",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "操作手册",
+        "CLI",
+        "最佳实践"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "手册",
+      "degree": 15
+    },
+    {
+      "id": "伐谋Skills快速参考",
+      "title": "伐谋Skills快速参考",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "Skills",
+        "速查"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "伐谋k8s调试",
+      "title": "FAM POC K8s/MySQL 查询记录",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "k8s",
+        "MySQL",
+        "调试"
+      ],
+      "date": "2026-06-30",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "EXP-20260706141426-ovfz52_神经网络0分问题排查记录 1",
+      "title": "EXP-20260706141426-ovfz52 神经网络0分问题排查记录",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "报错定位",
+        "神经网络",
+        "深度学习"
+      ],
+      "date": "2026-07-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "零售预测公有云案例分析",
+      "title": "零售预测公有云案例分析",
+      "domain": "平台与方案",
+      "tags": [
+        "伐谋",
+        "公有云",
+        "零售预测",
+        "案例分析"
+      ],
+      "date": "2026-08-03",
+      "status": "active",
+      "type": "案例",
+      "degree": 15
+    },
+    {
+      "id": "云厂商AI大模型行业调研报告",
+      "title": "云厂商AI大模型行业调研报告",
+      "domain": "平台与方案",
+      "tags": [
+        "调研报告",
+        "云厂商",
+        "AI",
+        "大模型",
+        "百度智能云",
+        "竞品分析"
+      ],
+      "date": "2026-06-03",
+      "status": "archived",
+      "type": "报告",
+      "degree": 8
+    },
+    {
+      "id": "小智AI与百度BRTC对比知识文档",
+      "title": "小智AI与百度BRTC对比知识文档",
+      "domain": "平台与方案",
+      "tags": [
+        "技术方案",
+        "小智AI",
+        "BRTC",
+        "芯片选型",
+        "通信协议",
+        "方案对比"
+      ],
+      "date": "2026-08-10",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "百度智能云与佛山市人工智能产业合作行动方案（建议稿）",
+      "title": "百度智能云与佛山市人工智能产业合作行动方案（建议稿）",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/报告",
+        "领域/政企合作"
+      ],
+      "date": "2026-06-16",
+      "status": "draft",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "百度产品线",
+      "title": "百度产品线",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/技术方案"
+      ],
+      "date": "2026-06-04",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "咖啡机器人语音点单内部技术选型与搭建方案",
+      "title": "咖啡机器人语音点单内部技术选型与搭建方案",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/技术方案"
+      ],
+      "date": "2026-06-16",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "技术方案-索引",
+      "title": "技术方案索引",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 70
+    },
+    {
+      "id": "AI芯片竞品报告",
+      "title": "AI芯片竞品报告",
+      "domain": "平台与方案",
+      "tags": [
+        "类型/技术方案",
+        "领域/AI"
+      ],
+      "date": "2026-06-01",
+      "status": "active",
+      "type": "报告",
+      "degree": 9
+    },
+    {
+      "id": "会议纪要-索引",
+      "title": "会议纪要索引",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 48
+    },
+    {
+      "id": "6.4 会议纪要",
+      "title": "6.4 会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-06-04",
+      "status": "active",
+      "type": "会议",
+      "degree": 4
+    },
+    {
+      "id": "8.18 兴齐眼药Dumate交流会议纪要",
+      "title": "8.18 兴齐眼药Dumate交流会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-08-18",
+      "status": "active",
+      "type": "会议",
+      "degree": 6
+    },
+    {
+      "id": "7.21 会议纪要",
+      "title": "7.21 会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-07-21",
+      "status": "active",
+      "type": "会议",
+      "degree": 3
+    },
+    {
+      "id": "7.15屈臣氏会议纪要",
+      "title": "【20260715】屈臣氏伐谋平台使用问题沟通会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-07-15",
+      "status": "active",
+      "type": "会议",
+      "degree": 4
+    },
+    {
+      "id": "6.10 锂电池",
+      "title": "6.10 锂电池",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-06-10",
+      "status": "active",
+      "type": "笔记",
+      "degree": 3
+    },
+    {
+      "id": "6.9 拉普拉斯会议纪要",
+      "title": "6.9 拉普拉斯会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-06-09",
+      "status": "active",
+      "type": "会议",
+      "degree": 3
+    },
+    {
+      "id": "20260817中兴云电脑-百度Dumate合作交流会议纪要",
+      "title": "【20260817】中兴云电脑-百度Dumate合作交流会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "会议纪要",
+        "Dumate",
+        "中兴云电脑",
+        "合作交流"
+      ],
+      "date": "2026-08-17",
+      "status": "active",
+      "type": "会议",
+      "degree": 6
+    },
+    {
+      "id": "6.9会议转录",
+      "title": "6.9会议转录",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-06-09",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "0716 dumate产品分享会议纪要",
+      "title": "0716 dumate产品分享会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-07-16",
+      "status": "active",
+      "type": "会议",
+      "degree": 3
+    },
+    {
+      "id": "0629 小程序后端对齐会",
+      "title": "0629 小程序后端对齐会",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "2026-06-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 3
+    },
+    {
+      "id": "智能纪要：SIC本体场景建设链路咨询 2026年8月4日",
+      "title": "SIC 本体场景建设链路咨询会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "会议纪要",
+        "本体",
+        "Data Agent",
+        "门店经营分析"
+      ],
+      "date": "2026-08-04",
+      "status": "active",
+      "type": "会议",
+      "degree": 2
+    },
+    {
+      "id": "晨芯时代会议纪要",
+      "title": "晨芯时代会议纪要",
+      "domain": "会议纪要",
+      "tags": [
+        "类型/会议纪要"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "会议",
+      "degree": 3
+    },
+    {
+      "id": "项目经历包装清单",
+      "title": "项目经历可包装清单（基于知识库挖掘）",
+      "domain": "自我成长",
+      "tags": [
+        "个人",
+        "简历"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "简历-索引",
+      "title": "简历模块 · 索引",
+      "domain": "自我成长",
+      "tags": [
+        "简历",
+        "个人",
+        "索引"
+      ],
+      "date": "2026-07-22",
+      "status": "active",
+      "type": "索引",
+      "degree": 16
+    },
+    {
+      "id": "售前解决方案岗位JD梳理",
+      "title": "国内五大云厂商「售前解决方案」岗位 JD 梳理",
+      "domain": "自我成长",
+      "tags": [
+        "个人",
+        "简历"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "简历_完整版_售前解决方案",
+      "title": "简历（完整整合版 · 售前解决方案方向）",
+      "domain": "自我成长",
+      "tags": [
+        "个人",
+        "简历",
+        "售前",
+        "百度智能云"
+      ],
+      "date": "2026-07-23",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "百度智能云项目面试QA知识库",
+      "title": "百度智能云项目面试 QA 知识库",
+      "domain": "自我成长",
+      "tags": [
+        "面试",
+        "解决方案架构师",
+        "QA",
+        "自我成长"
+      ],
+      "date": "2026-08-06",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "简历_项目经历初稿",
+      "title": "简历「项目经历」模块（浓缩定稿 · 可直接写入）",
+      "domain": "自我成长",
+      "tags": [
+        "个人",
+        "简历"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "简历_售前解决方案_可复制",
+      "title": "简历_售前解决方案_可复制",
+      "domain": "自我成长",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 1
+    },
+    {
+      "id": "AI技术学习",
+      "title": "AI技术学习",
+      "domain": "自我成长",
+      "tags": [
+        "个人成长",
+        "AI",
+        "深度学习",
+        "OCR"
+      ],
+      "date": "2026-07-10",
+      "status": "active",
+      "type": "笔记",
+      "degree": 40
+    },
+    {
+      "id": "FDE轻量企业智能体构建思想（视频学习笔记）",
+      "title": "FDE轻量企业智能体构建思想（视频学习笔记）",
+      "domain": "自我成长",
+      "tags": [
+        "AI技术学习",
+        "Agent",
+        "FDE",
+        "企业知识库",
+        "RAG"
+      ],
+      "date": "2026-08-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "PaddleOCR-VL-1.6 深度学习笔记",
+      "title": "PaddleOCR-VL-1.6 深度学习笔记",
+      "domain": "自我成长",
+      "tags": [
+        "AI技术学习",
+        "OCR",
+        "文档解析",
+        "飞桨",
+        "VLM"
+      ],
+      "date": "2026-07-10",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "代码仓库学习-索引",
+      "title": "代码仓库学习 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 52
+    },
+    {
+      "id": "agent-browser-代码仓库分析",
+      "title": "Agent Browser v0.33.1：面向 Agent 的浏览器 CLI",
+      "domain": "自我成长",
+      "tags": [
+        "Agent Browser",
+        "浏览器自动化",
+        "CLI",
+        "权限控制"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "agent-browser-索引",
+      "title": "Agent Browser 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "浏览器自动化",
+        "Agent"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "索引",
+      "degree": 4
+    },
+    {
+      "id": "crewai-代码仓库分析",
+      "title": "CrewAI v1.15.8：分析员加审阅员多 Agent 编排",
+      "domain": "自我成长",
+      "tags": [
+        "CrewAI",
+        "多智能体",
+        "Agent",
+        "工作流",
+        "审阅"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "crewai-索引",
+      "title": "CrewAI 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "CrewAI",
+        "多智能体",
+        "工作流编排"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "索引",
+      "degree": 4
+    },
+    {
+      "id": "markitdown-索引",
+      "title": "MarkItDown 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "MarkItDown",
+        "Markdown",
+        "文档转换"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "索引",
+      "degree": 4
+    },
+    {
+      "id": "markitdown-代码仓库分析",
+      "title": "MarkItDown v0.1.6：PDF、Office、HTML 转 Markdown",
+      "domain": "自我成长",
+      "tags": [
+        "MarkItDown",
+        "Markdown",
+        "PDF",
+        "Office",
+        "文档处理"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "playwright-索引",
+      "title": "Playwright 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "Playwright",
+        "端到端测试"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "索引",
+      "degree": 4
+    },
+    {
+      "id": "playwright-代码仓库分析",
+      "title": "Playwright v1.62.0：真实浏览器自动化、截图与端到端验收",
+      "domain": "自我成长",
+      "tags": [
+        "Playwright",
+        "浏览器自动化",
+        "E2E",
+        "截图测试"
+      ],
+      "date": "2026-07-29",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "worldmonitor-代码仓库分析",
+      "title": "WorldMonitor 代码仓库分析",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "TypeScript",
+        "OSINT",
+        "实时数据平台",
+        "Vercel Edge",
+        "MCP"
+      ],
+      "date": "2026-07-23",
+      "status": "active",
+      "type": "笔记",
+      "degree": 3
+    },
+    {
+      "id": "pi-代码仓库分析",
+      "title": "pi-代码仓库分析",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "AI Agent",
+        "TypeScript"
+      ],
+      "date": "2026-07-15",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "we-mp-rss-索引",
+      "title": "we-mp-rss 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 5
+    },
+    {
+      "id": "we-mp-rss-代码仓库分析",
+      "title": "we-mp-rss-代码仓库分析",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "RSS",
+        "微信公众号",
+        "爬虫",
+        "FastAPI"
+      ],
+      "date": "2026-06-22",
+      "status": "active",
+      "type": "笔记",
+      "degree": 7
+    },
+    {
+      "id": "headroom-代码仓库分析",
+      "title": "headroom-代码仓库分析",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "AI Agent",
+        "上下文压缩",
+        "Python"
+      ],
+      "date": "2026-06-22",
+      "status": "active",
+      "type": "笔记",
+      "degree": 5
+    },
+    {
+      "id": "headroom-索引",
+      "title": "headroom 索引",
+      "domain": "自我成长",
+      "tags": [
+        "代码仓库学习",
+        "索引"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 6
+    },
+    {
+      "id": "DeepSeek-Harness-Seedance六镜头提示词-90秒",
+      "title": "DeepSeek Harness · Seedance 六镜头提示词（90 秒）",
+      "domain": "自我成长",
+      "tags": [
+        "DeepSeek",
+        "Harness",
+        "Seedance",
+        "提示词",
+        "视频"
+      ],
+      "date": "2026-08-14",
+      "status": "active",
+      "type": "笔记",
+      "degree": 2
+    },
+    {
+      "id": "DeepSeek-Harness视频分镜脚本-90秒",
+      "title": "DeepSeek Harness 视频分镜脚本（90 秒）",
+      "domain": "自我成长",
+      "tags": [
+        "DeepSeek",
+        "Harness",
+        "视频脚本",
+        "分镜"
+      ],
+      "date": "2026-08-14",
+      "status": "active",
+      "type": "笔记",
+      "degree": 2
+    },
+    {
+      "id": "DeepSeek-Harness研究报告-初稿",
+      "title": "DeepSeek Harness 研究报告（初稿）",
+      "domain": "自我成长",
+      "tags": [
+        "DeepSeek",
+        "Harness",
+        "Agent",
+        "研究"
+      ],
+      "date": "2026-08-14",
+      "status": "active",
+      "type": "报告",
+      "degree": 2
+    },
+    {
+      "id": "竞品分享会-dpharness",
+      "title": "DeepSeek Harness 竞品分享会",
+      "domain": "自我成长",
+      "tags": [
+        "DeepSeek",
+        "Harness",
+        "竞品",
+        "分享会"
+      ],
+      "date": "2026-08-14",
+      "status": "active",
+      "type": "笔记",
+      "degree": 2
+    },
+    {
+      "id": "DeepseekHarness-索引",
+      "title": "DeepSeek Harness 研究索引",
+      "domain": "自我成长",
+      "tags": [
+        "DeepSeek",
+        "Harness",
+        "Agent",
+        "索引",
+        "MOC"
+      ],
+      "date": "2026-08-14",
+      "status": "active",
+      "type": "索引",
+      "degree": 11
+    },
+    {
+      "id": "云计算架构师路线图-索引",
+      "title": "云计算架构师路线图-索引",
+      "domain": "自我成长",
+      "tags": [
+        "索引",
+        "云计算架构师",
+        "学习路线图"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "索引",
+      "degree": 49
+    },
+    {
+      "id": "2026-07-13-EP31-AI产业链跟踪5月刊-从LTA长协到800VDC电力链，寻找AI 硬件的新机会",
+      "title": "EP31-AI产业链跟踪5月刊-从LTA长协到800VDC电力链，寻找AI 硬件的新机会",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "podcast-transcript",
+        "current-research"
+      ],
+      "date": "2026-07-13",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "2026-07-09-EP37-AI产业链6月刊-META鬼故事 PK 存储爆裂财报-硬件的下半场",
+      "title": "EP37-AI产业链6月刊-META鬼故事 PK 存储爆裂财报-硬件的下半场",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "podcast-transcript",
+        "current-research"
+      ],
+      "date": "2026-07-09",
+      "status": "active",
+      "type": "笔记",
+      "degree": 9
+    },
+    {
+      "id": "system-architecture",
+      "title": "系统架构基础与方案设计（系统设计）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/system-design",
+        "module/system-design"
+      ],
+      "date": "2026-07-09",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 19
+    },
+    {
+      "id": "palantir-story",
+      "title": "百度胜算与 Palantir 调研（云基础设施）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/cloud-infra",
+        "module/cloud-infra"
+      ],
+      "date": "2026-07-16",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "ontology-story",
+      "title": "Ontology（云基础设施）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/cloud-infra",
+        "module/cloud-infra"
+      ],
+      "date": "2026-07-13",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "domain-69xo4x-story",
+      "title": "计算机网络（云基础设施）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/cloud-infra",
+        "module/cloud-infra"
+      ],
+      "date": "2026-07-10",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "k8s-story",
+      "title": "运维容器化 K8s（云基础设施学习笔记）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/cloud-infra",
+        "module/cloud-infra"
+      ],
+      "date": "2026-07-23",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "2026-07-09-dell-1996-p76whf",
+      "title": "Dell 1996 设计语言实施研究",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/current-research",
+        "module/current-research",
+        "blog-research"
+      ],
+      "date": "2026-07-09",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "2026-07-13-ep31-ai-5-lta-800vdc-ai-hyn6rz",
+      "title": "EP31-AI产业链跟踪5月刊-从LTA长协到800VDC电力链，寻找AI 硬件的新机会",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/current-research",
+        "module/current-research",
+        "podcast-research"
+      ],
+      "date": "2026-07-13",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "2026-07-09-ep37-ai-6-meta-pk-btbsji",
+      "title": "EP37-AI产业链6月刊-META鬼故事 PK 存储爆裂财报-硬件的下半场",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/current-research",
+        "module/current-research",
+        "podcast-research"
+      ],
+      "date": "2026-07-09",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 15
+    },
+    {
+      "id": "prometheus-operator-story",
+      "title": "Prometheus Operator（DevOps/SRE）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/devops-sre",
+        "module/devops-sre"
+      ],
+      "date": "2026-07-13",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "gpu-story",
+      "title": "GPU 云服务器选型（AI 与大模型）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/ai-llm",
+        "module/ai-llm"
+      ],
+      "date": "2026-07-08",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 17
+    },
+    {
+      "id": "domain-5znhll-story",
+      "title": "深度学习完整技术蓝图（AI 与大模型）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/ai-llm",
+        "module/ai-llm"
+      ],
+      "date": "2026-07-10",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 16
+    },
+    {
+      "id": "linux-story",
+      "title": "Linux（计算机基础）",
+      "domain": "自我成长",
+      "tags": [
+        "cloud-architect-roadmap",
+        "roadmap/cs-foundation",
+        "module/cs-foundation"
+      ],
+      "date": "2026-07-09",
+      "status": "candidate",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "知识库管理专家套件-原理与架构",
+      "title": "知识库管理专家套件 · 原理与架构",
+      "domain": "知识地图",
+      "tags": [
+        "知识地图",
+        "LlmWiki",
+        "方法论"
+      ],
+      "date": "2026-08-22",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    },
+    {
+      "id": "SCHEMA",
+      "title": "📐 知识库规范（SCHEMA）",
+      "domain": "知识地图",
+      "tags": [
+        "知识地图"
+      ],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 11
+    },
+    {
+      "id": "知识地图",
+      "title": "个人知识地图 · 总入口",
+      "domain": "知识地图",
+      "tags": [
+        "知识地图",
+        "索引",
+        "关系图谱"
+      ],
+      "date": "2026-07-22",
+      "status": "active",
+      "type": "笔记",
+      "degree": 51
+    },
+    {
+      "id": "2026-07-23",
+      "title": "2026-07-23",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 10
+    },
+    {
+      "id": "2026-07-28",
+      "title": "2026-07-28",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 18
+    },
+    {
+      "id": "2026-08-22",
+      "title": "2026-08-22",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 1
+    },
+    {
+      "id": "2026-08-06",
+      "title": "2026-08-06",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 2
+    },
+    {
+      "id": "2026-08-17",
+      "title": "2026-08-17",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 6
+    },
+    {
+      "id": "2026-08-07",
+      "title": "知识库夜间增量整理报告 2026-08-07",
+      "domain": "知识地图",
+      "tags": [
+        "知识地图",
+        "整理日志"
+      ],
+      "date": "2026-08-07",
+      "status": "active",
+      "type": "报告",
+      "degree": 7
+    },
+    {
+      "id": "2026-08-13",
+      "title": "2026-08-13",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 2
+    },
+    {
+      "id": "2026-08-03",
+      "title": "知识库整理日志 2026-08-03",
+      "domain": "知识地图",
+      "tags": [
+        "知识地图",
+        "巡检",
+        "整理日志"
+      ],
+      "date": "2026-08-03",
+      "status": "active",
+      "type": "笔记",
+      "degree": 8
+    },
+    {
+      "id": "2026-07-30",
+      "title": "2026-07-30",
+      "domain": "知识地图",
+      "tags": [],
+      "date": "",
+      "status": "active",
+      "type": "笔记",
+      "degree": 14
+    },
+    {
+      "id": "个人助手-学习索引",
+      "title": "个人助手-学习索引",
+      "domain": "知识地图",
+      "tags": [
+        "个人助手",
+        "索引",
+        "skill"
+      ],
+      "date": "2026-08-03",
+      "status": "active",
+      "type": "索引",
+      "degree": 8
+    },
+    {
+      "id": "Skills-MOC",
+      "title": "Skills-MOC",
+      "domain": "知识地图",
+      "tags": [
+        "personal-agent",
+        "skill"
+      ],
+      "date": "2026-07-31",
+      "status": "active",
+      "type": "索引",
+      "degree": 4
+    },
+    {
+      "id": "Agent-工具权限分级",
+      "title": "Agent 工具权限分级",
+      "domain": "其他",
+      "tags": [
+        "personal-agent",
+        "skill"
+      ],
+      "date": "2026-07-30",
+      "status": "active",
+      "type": "笔记",
+      "degree": 4
+    }
+  ]
+}
