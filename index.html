@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>知识库看板数据</title>
+  <style>
+    :root {
+      --bg: #FAF9F5;
+      --fg: #1F1B18;
+      --accent: #D97757;
+      --muted: #9A9590;
+      --card-bg: #FFFFFF;
+      --border: #E8E6DD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-family: Georgia, "Noto Serif SC", serif;
+      font-size: 2rem;
+      font-weight: 500;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    pre {
+      background: #F4F3EF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px;
+      font-size: 0.8rem;
+      overflow-x: auto;
+      font-family: "SF Mono", "Fira Code", monospace;
+    }
+    code {
+      background: #F4F3EF;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-size: 0.85em;
+      font-family: "SF Mono", "Fira Code", monospace;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .btn:hover {
+      opacity: 0.9;
+      text-decoration: none;
+    }
+    .section {
+      margin-bottom: 16px;
+    }
+    .section h2 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: var(--fg);
+    }
+    .section p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .stat {
+      text-align: center;
+      padding: 12px;
+      background: #FAF9F5;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .stat-value {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 知识库看板数据</h1>
+  <p class="subtitle">实时同步 · 可视化看板 · <a href="https://app-dv48n1ov6l8h.appmiaoda.com" target="_blank">秒哒看板入口 ↗</a></p>
+
+  <div class="card">
+    <div class="status">
+      <span class="status-dot"></span>
+      <span id="last-update">正在获取数据...</span>
+    </div>
+    <div class="stats" id="stats">
+      <div class="stat"><div class="stat-value">-</div><div class="stat-label">笔记数</div></div>
+      <div class="stat"><div class="stat-value">-</div><div class="stat-label">知识域</div></div>
+      <div class="stat"><div class="stat-value">-</div><div class="stat-label">链接数</div></div>
+      <div class="stat"><div class="stat-value">-</div><div class="stat-label">标签数</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section">
+      <h2>🔌 数据接口</h2>
+      <p>秒哒看板通过以下 URL 获取实时数据：</p>
+    </div>
+    <pre id="api-url">https://&lt;你的用户名&gt;.github.io/knowledge-base-dashboard/dashboardData.json</pre>
+    <div style="margin-top: 12px;">
+      <a class="btn" href="dashboardData.json" download="dashboardData.json">
+        ⬇️ 下载 JSON 数据
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section">
+      <h2>🔄 同步机制</h2>
+      <p>数据每晚会自动从本地知识库同步到 GitHub Pages：</p>
+    </div>
+    <pre>22:00  本地扫描知识库 → dashboardData.json
+22:05  推送 JSON 到 GitHub 仓库
+22:10  GitHub Actions 自动部署到 Pages</pre>
+  </div>
+
+  <script>
+    fetch('dashboardData.json')
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById('last-update').textContent = '最后更新：' + new Date().toLocaleString('zh-CN');
+        const stats = document.getElementById('stats');
+        stats.children[0].querySelector('.stat-value').textContent = data.totalNotes || '-';
+        stats.children[1].querySelector('.stat-value').textContent = data.domains ? Object.keys(data.domains).length : '-';
+        stats.children[2].querySelector('.stat-value').textContent = data.totalLinks || '-';
+        stats.children[3].querySelector('.stat-value').textContent = data.totalTags || '-';
+      })
+      .catch(() => {
+        document.getElementById('last-update').textContent = '数据加载中，请稍后...';
+      });
+  </script>
+</body>
+</html>
