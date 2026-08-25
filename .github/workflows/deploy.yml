@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'dashboardData.json'
+      - 'docs/dashboardData.json'
       - 'index.html'
   workflow_dispatch:
 
